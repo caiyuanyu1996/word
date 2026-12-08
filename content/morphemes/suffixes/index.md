@@ -3,7 +3,7 @@ title: Suffixes
 publish: true
 date: 2026-12-08
 tags:
-  - roots
+  - morphemes
   - suffix
 ---
 
@@ -25,7 +25,7 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 
 | Suffix | Meaning | Examples |
 |---|---|---|
-| -able / -ible | can be done | portable, visible |
+| [[able]] | can be done | [[portable]], visible |
 | -ful | full of | useful, powerful |
 | -less | without | waterproof, useless |
 | -ous | having the quality | dangerous, porous |
@@ -46,4 +46,4 @@ Adding a suffix can shift the stressed syllable forward:
 - **PHO**tograph → pho**TO**graphy → photo**GRAPH**ic
 - **A**nalyse → a**NAL**ysis → ana**LYT**ic
 
-This is one of the most reliable stress rules in English — full patterns in [[word-stress|word stress]].
+The full stress rules live in English Notes: [word stress](https://en.caiyuanyu.cc/pronunciation/word-stress).

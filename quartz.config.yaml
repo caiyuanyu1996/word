@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: English Notes
+  pageTitle: Word Notes
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -8,7 +8,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: en.caiyuanyu.cc
+  baseUrl: word.caiyuanyu.cc
   ignorePatterns:
     - private
     - templates
@@ -206,6 +206,7 @@ plugins:
     options:
       links:
         "博客": https://caiyuanyu.cc
+        "English Notes": https://en.caiyuanyu.cc
         "GitHub": https://github.com/caiyuanyu1996
     layout:
       position: footer

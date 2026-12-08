@@ -1,19 +1,22 @@
 ---
-title: English Notes
+title: Word Notes
 publish: true
 date: 2026-12-08
 ---
 
-Three layers decide whether a sentence is **correct**, **guessable**, and **natural**. This site is organised around them.
+Every word is a node, and every node is wired to the parts that build it: **prefix + root + suffix**. Open a word, and the graph shows its family. Open a root, and every word built from it comes back automatically.
 
 ## Start here
 
-- [[grammar/index|Grammar]] — tense, articles, agreement: the rules that break sentences
-- [[roots/index|Word Roots & Affixes]] — decode unfamiliar words instead of memorising them
-- [[pronunciation/index|Pronunciation]] — stress, intonation, connected speech
+- [[words/index|Words]] — one page per word, with the sentences that make it stick
+- [[morphemes/index|Morphemes]] — prefixes, roots, and suffixes: the finite toolkit behind thousands of words
 
-## How to use this site
+## How the network works
 
-Each section has a map of contents. Notes link to each other, so you can follow a thread from a rule to the sound it produces — for example from [[tenses-overview|tense forms]] to [[sentence-stress|where the stress falls]] when you actually say the sentence.
+Words are the memorisation unit. Morphemes are the junctions: a word links to its root and affixes, and the morpheme pages collect the whole family without anyone maintaining a list.
 
-Everything here is written as a working note, not a textbook chapter: short rules, contrast tables, and the mistakes that keep coming back.
+New word pages are created only when a video or article actually uses the word — no empty dictionary, just a network that grows with real sentences.
+
+## Beyond vocabulary
+
+Grammar and pronunciation live in a separate site on purpose: [English Notes](https://en.caiyuanyu.cc/). Sentence structure, stress, and intonation link back here whenever a word is involved.

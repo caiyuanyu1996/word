@@ -3,7 +3,7 @@ title: Prefixes
 publish: true
 date: 2026-12-08
 tags:
-  - roots
+  - morphemes
   - prefix
 ---
 
@@ -28,10 +28,10 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 |---|---|---|
 | sub- | under | submarine, submerge |
 | super- | above, beyond | superstructure, supervise |
-| trans- | across | transport, translate |
+| [[trans]] | across | [[transport]], translate |
 | inter- | between | interact, international |
 | intra- | within | intranet, intramuscular |
-| ex- | out, former | export, exhale, ex-manager |
+| [[ex]] | out, former | [[export]], exhale, ex-manager |
 | pre- / post- | before / after | preview, postpone |
 | re- | again, back | rebuild, return |
 | co- / con- | together | cooperate, connect |
@@ -49,4 +49,4 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 
 *Submerge*, *emerge*, *merge*: all share **merg- (to dip, sink)**. *Sub-* sends it under, *e- (ex-)* brings it out. You do not need three separate memories — one root plus two directions is enough.
 
-See the same logic applied to a single root in [[root-port|port]].
+See the same logic applied to a full family in [[port|the root port]].
