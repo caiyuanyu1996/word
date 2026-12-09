@@ -1,6 +1,7 @@
 ---
 title: Word Notes
 publish: true
+unlisted: true
 date: 2026-12-08
 ---
 
