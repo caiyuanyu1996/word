@@ -20,4 +20,4 @@ aliases:
 
 ## How to read it
 
-When you spot *trans-*, look for two points: a starting side and a destination side. The root tells you what moves between them. In [[transport]], [[port]] means *carry* — carrying across the distance.
+When you spot *trans-*, look for two points: a starting side and a destination side. The root tells you what moves between them. In [[transport]], the root *port* means *carry* — carrying across the distance.

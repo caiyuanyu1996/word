@@ -13,6 +13,36 @@ One page per word, and a page is created only when real content — a video, an 
 - [[transport]] — carry across
 - [[export]] — carry out
 - [[portable]] — can be carried
+- [[predict]] — say before
+- [[contradict]] — speak against
+- [[dictionary]] — collection of words
+- [[convert]] — turn thoroughly
+- [[reverse]] — turn back
+- [[vertical]] — upright
+- [[compose]] — put together
+- [[expose]] — put out
+- [[position]] — a placed spot
+- [[describe]] — write down
+- [[subscribe]] — write under
+- [[script]] — written text
+- [[inspect]] — look into
+- [[respect]] — look back at
+- [[spectator]] — one who looks
+- [[transmit]] — send across
+- [[admit]] — send to
+- [[mission]] — act of sending
+- [[introduce]] — lead in
+- [[conduct]] — lead together
+- [[produce]] — lead forward
+- [[attract]] — pull toward
+- [[subtract]] — pull away
+- [[tractor]] — thing that pulls
+- [[photograph]] — written with light
+- [[telegram]] — writing from far
+- [[graphic]] — relating to drawing
+- [[dialogue]] — speech across
+- [[logic]] — of reason
+- [[biology]] — study of life
 
 ## What a word page contains
 

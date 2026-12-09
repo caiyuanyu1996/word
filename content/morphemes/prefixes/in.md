@@ -1,0 +1,26 @@
+---
+title: "Prefix: in-"
+publish: true
+date: 2026-12-09
+tags:
+  - morphemes
+  - prefix
+  - latin
+aliases:
+  - in
+  - im-
+  - il-
+  - ir-
+---
+
+**in-** has two distinct jobs. As a **direction** prefix it means *in, into, inside*; as a **negation** prefix it means *not*. It assimilates to the next consonant: *im-* before p/m/b, *il-* before l, *ir-* before r.
+
+## Core sense
+
+- into: [[inspect]] (look into), include, income
+- not: impossible, illegal, irregular
+- assimilation: import, impulse, illogical, irregular
+
+## How to read it
+
+Tell the two senses apart by the root: with a motion root it is "in"; with a descriptive root it is often "not". In [[inspect]], *spect* means *look*, so here it is *look into*.

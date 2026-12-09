@@ -12,6 +12,16 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 ## Roots in this vault
 
 - [[port]] — *portare*, to carry
+- [[dict]] — *dicere*, to say
+- [[vert]] — *vertere*, to turn
+- [[pos]] — *ponere*, to put, place
+- [[scrib]] — *scribere*, to write
+- [[spect]] — *spectare*, to look
+- [[mit]] — *mittere*, to send
+- [[duct]] — *ducere*, to lead
+- [[tract]] — *trahere*, to pull
+- [[graph]] — *graphein*, to write, draw
+- [[log]] — *logos*, word, reason, study
 
 ## How families form
 

@@ -26,15 +26,25 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 
 | Prefix | Meaning | Examples |
 |---|---|---|
-| sub- | under | submarine, submerge |
+| [[sub]] | under | [[subscribe]], [[subtract]], submarine, submerge |
 | super- | above, beyond | superstructure, supervise |
-| [[trans]] | across | [[transport]], translate |
+| [[trans]] | across | [[transport]], [[transmit]], translate |
 | inter- | between | interact, international |
 | intra- | within | intranet, intramuscular |
-| [[ex]] | out, former | [[export]], exhale, ex-manager |
-| pre- / post- | before / after | preview, postpone |
-| re- | again, back | rebuild, return |
-| co- / con- | together | cooperate, connect |
+| [[ex]] | out, former | [[export]], [[expose]], exhale, ex-manager |
+| [[pre]] / post- | before / after | [[predict]], preview, postpone |
+| [[re]] | again, back | [[reverse]], [[respect]], rebuild, return |
+| [[com]] | together | [[convert]], [[compose]], [[conduct]], connect |
+| [[contra]] | against | [[contradict]], contrast, controversy |
+| [[de]] | down, away | [[describe]], descend, detach |
+| [[in]] | into / not | [[inspect]], include, impossible, illegal |
+| [[ad]] | to, toward | [[attract]], [[admit]], accept, affect |
+| [[pro]] | forward | [[produce]], project, progress |
+| [[intro]] | inward | [[introduce]], introspect, introvert |
+| [[photo]] | light (Greek) | [[photograph]], photosynthesis, photon |
+| [[tele]] | far (Greek) | [[telegram]], telephone, telescope |
+| [[dia]] | across (Greek) | [[dialogue]], diameter, diagnosis |
+| [[bio]] | life (Greek) | [[biology]], biography, biodegradable |
 
 ## Degree
 

@@ -1,0 +1,23 @@
+---
+title: "Prefix: pre-"
+publish: true
+date: 2026-12-09
+tags:
+  - morphemes
+  - prefix
+  - latin
+aliases:
+  - pre
+  - prae-
+---
+
+**pre-** means **before, in front of** (in time or in place). It never changes the word class.
+
+## Core sense
+
+- before in time: [[predict]] (say before), preheat, preview
+- in front of: prefix, preface, preposition
+
+## How to read it
+
+Pair *pre-* with the root's action: in [[predict]], *dict* means *say*, so the word is literally *say before* — foretelling something ahead of it happening.

@@ -13,24 +13,27 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 
 | Suffix | Meaning | Examples |
 |---|---|---|
-| -tion / -sion | the act or result | production, decision |
+| [[ion]] / -sion | the act or result | [[position]], [[dictionary]], production, decision |
 | -ment | result, state | equipment, agreement |
 | -ness | quality | darkness, effectiveness |
 | -ity | quality, state | clarity, reliability |
 | -ance / -ence | state, action | performance, difference |
-| -er / -or | person or thing that does | diver, instructor, sensor |
+| [[or]] | person or thing that does | [[spectator]], [[tractor]], diver, sensor |
 | -ist / -ism | person / system of belief | physicist, realism |
+| [[ary]] | collection, place, person | [[dictionary]], library, secretary |
+| [[y]] | field of study / quality | [[biology]], geology, happy, difficulty |
 
 ## Adjective suffixes
 
 | Suffix | Meaning | Examples |
 |---|---|---|
 | [[able]] | can be done | [[portable]], visible |
+| [[al]] | relating to | [[vertical]], coastal, natural |
+| [[ic]] | relating to / of | [[graphic]], [[logic]], basic, organic |
 | -ful | full of | useful, powerful |
 | -less | without | waterproof, useless |
 | -ous | having the quality | dangerous, porous |
 | -ive | tending to | effective, corrosive |
-| -al / -ic | relating to | coastal, oceanic |
 
 ## Verb and adverb suffixes
 

@@ -26,4 +26,4 @@ description: Easy to carry or move around.
 
 ## Word family
 
-Same root: [[transport]], [[export]] — full family on [[port|root port]]. Suffix entry: [[able]].
+Same root: transport, export — full family on [[port|root port]]. Suffix entry: [[able]].

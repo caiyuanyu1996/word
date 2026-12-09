@@ -27,4 +27,4 @@ The noun stresses the first syllable, the verb the second — full pattern in En
 
 ## Word family
 
-Same root: [[export]], [[portable]] — and the full family on the [[port|root port]] page. The prefix has its own entry: [[trans]].
+Same root: export, portable — and the full family on the [[port|root port]] page. The prefix has its own entry: [[trans]].

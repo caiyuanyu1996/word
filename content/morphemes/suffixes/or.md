@@ -1,0 +1,24 @@
+---
+title: "Suffix: -or"
+publish: true
+date: 2026-12-09
+tags:
+  - morphemes
+  - suffix
+  - latin
+aliases:
+  - -or
+  - -er
+  - -ator
+---
+
+**-or** (and the Germanic variant **-er**) marks **a person or thing that performs** the action of the verb.
+
+## Core sense
+
+- person who does: [[spectator]] (one who looks), actor, instructor
+- thing that does: [[tractor]] (thing that pulls), detector, sensor
+
+## How to read it
+
+In [[spectator]], the root *spect* means *look*, so *-or* turns it into "one who looks".

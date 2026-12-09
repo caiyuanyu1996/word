@@ -29,4 +29,4 @@ The second sentence shows the modern software sense keeping the same literal log
 
 ## Word family
 
-Same root: [[transport]], [[portable]] — full family on [[port|root port]]. Prefix entry: [[ex]].
+Same root: transport, portable — full family on [[port|root port]]. Prefix entry: [[ex]].

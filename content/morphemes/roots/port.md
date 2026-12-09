@@ -16,9 +16,9 @@ aliases:
 
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
-| [[export]] | [[ex]] (out) + port | carry out | send goods abroad |
-| [[transport]] | [[trans]] (across) + port | carry across | move people or goods |
-| [[portable]] | port + [[able]] | can be carried | easy to move |
+| [[export]] | ex- (out) + port | carry out | send goods abroad |
+| [[transport]] | trans- (across) + port | carry across | move people or goods |
+| [[portable]] | port + -able | can be carried | easy to move |
 | import | im- (in) + port | carry in | bring goods into a country |
 | support | sup- (from below) + port | carry from underneath | hold up; help |
 | report | re- (back) + port | carry back | bring news back |

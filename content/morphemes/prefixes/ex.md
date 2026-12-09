@@ -21,4 +21,4 @@ aliases:
 
 ## How to read it
 
-Pair *ex-* with the root's action: in [[export]], [[port]] means *carry*, so the word is literally *carry out* — goods moving out across a border.
+Pair *ex-* with the root's action: in [[export]], the root *port* means *carry*, so the word is literally *carry out* — goods moving out across a border.
