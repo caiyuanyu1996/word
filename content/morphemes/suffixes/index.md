@@ -49,5 +49,3 @@ Adding a suffix can shift the stressed syllable forward:
 
 - **PHO**tograph → pho**TO**graphy → photo**GRAPH**ic
 - **A**nalyse → a**NAL**ysis → ana**LYT**ic
-
-The full stress rules live in English Notes: [word stress](https://en.caiyuanyu.cc/pronunciation/word-stress).

@@ -18,7 +18,7 @@ description: Carry people or goods across a distance.
 - **Verb** /trɑːnˈspɔːt/ — move people or goods from one place to another
 - **Noun** /ˈtrænspɔːt/ — the system or act of moving them; the vehicles used
 
-The noun stresses the first syllable, the verb the second — full pattern in English Notes: [word stress](https://en.caiyuanyu.cc/pronunciation/word-stress).
+The noun stresses the first syllable, the verb the second.
 
 ## Remember with sentences
 
