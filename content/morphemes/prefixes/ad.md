@@ -25,3 +25,12 @@ aliases:
 ## How to read it
 
 Pair *ad-* with the root's action: in [[attract]], *tract* means *pull*, so the word is *pull toward* — drawing something closer.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[admit]] | ad- (to) + mit (send) → send to | **Verb.** Allow someone to enter, or agree that something is true. Here *ad-* directs the sending toward a place or toward a truth. |
+| [[attract]] | at- (toward) + tract (pull) → pull toward | **Verb.** Draw something physically closer, or win interest and attention. *at-* is *ad-* assimilated before *t*. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

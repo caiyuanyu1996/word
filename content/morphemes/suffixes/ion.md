@@ -22,3 +22,13 @@ aliases:
 ## Why two spellings
 
 *-tion* attaches to clear verb stems (produce → production), while *-sion* appears on Latin-bound stems with a changed consonant (decide → decision). The meaning is identical.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[dictionary]] | dict (word) + -ion (collection) + -ary → a collection of words | **Noun.** A word-and-meaning reference book; here *-ion* marks the collected result rather than an action. |
+| [[mission]] | miss (send; variant of mit) + -ion (act/result) → act of sending out | **Noun.** A task or duty, the group sent to carry it out, or a long-term purpose. |
+| [[position]] | pos (place) + -ion (act/result) → act of placing | **Noun.** A place, location or stance, also a job role; **verb** = put something in a particular place. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

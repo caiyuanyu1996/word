@@ -24,3 +24,11 @@ aliases:
 ## How to read it
 
 Tell the two senses apart by the root: with a motion root it is "in"; with a descriptive root it is often "not". In [[inspect]], *spect* means *look*, so here it is *look into*.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[inspect]] | in- (into) + spect (look) → look into | **Verb.** Examine something carefully or officially. This is the direction sense of *in-*, not the negation sense. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

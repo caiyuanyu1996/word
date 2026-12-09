@@ -22,3 +22,12 @@ aliases:
 ## How to read it
 
 In [[spectator]], the root *spect* means *look*, so *-or* turns it into "one who looks".
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[spectator]] | spect (look) + -or (one who does) → one who looks on | **Noun.** A person who watches a show, game or event without taking part. |
+| [[tractor]] | tract (pull) + -or (thing that does) → thing that pulls | **Noun.** A powerful vehicle used to pull ploughs, trailers or heavy loads. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

@@ -22,3 +22,11 @@ aliases:
 ## How to read it
 
 In [[dictionary]], *dict* means *say/word*, so the suffix points to a collection of words.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[dictionary]] | dict (word) + -ion + -ary (collection) → collection of words | **Noun.** A reference book listing words in alphabetical order with meanings, pronunciation and usage. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

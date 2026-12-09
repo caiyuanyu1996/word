@@ -21,3 +21,11 @@ aliases:
 ## How to read it
 
 Pair *contra-* with the root's action: in [[contradict]], *dict* means *speak*, so the word is literally *speak against* — denying or going opposite to a statement.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[contradict]] | contra- (against) + dict (speak) → speak against | **Verb.** Assert the opposite of a statement, or be in conflict with it. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

@@ -20,3 +20,11 @@ aliases:
 ## How to read it
 
 In [[dialogue]], *log* means *speech*, so the word is speech carried across between people.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[dialogue]] | dia- (across) + log (speech) → speech across | **Noun.** A spoken or written exchange between people; a discussion held to settle differences. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

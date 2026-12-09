@@ -24,3 +24,13 @@ aliases:
 ## How to read it
 
 *Com-* often strengthens the root rather than meaning literally "with": in [[convert]], it marks a thorough turning, a complete change.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[compose]] | com- (together) + pos (put) → put together | **Verb.** Make up a whole from parts, or write music, a poem or a message. |
+| [[conduct]] | con- (together) + duct (lead) → lead together | **Verb.** Organise or lead an activity, or transmit heat and sound; **noun** = behaviour. *con-* is *com-* assimilated. |
+| [[convert]] | con- (thoroughly) + vert (turn) → turn thoroughly | **Verb.** Change into a different form, system or belief; **noun** = a person who changed. Here *com-* intensifies the turn rather than meaning "with". |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

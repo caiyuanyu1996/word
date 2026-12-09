@@ -22,3 +22,11 @@ aliases:
 ## How to read it
 
 Pair *pro-* with the root's action: in [[produce]], *duc* means *lead*, so the word is *lead forward* — bringing something out into being.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[produce]] | pro- (forward) + duc(e) (lead) → lead forward | **Verb.** Make, manufacture or bring something forth; **noun** /ˈprɒdjuːs/ = fresh farm goods. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

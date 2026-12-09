@@ -19,3 +19,11 @@ aliases:
 ## How to read it
 
 In [[photograph]], *graph* means *write/draw*, so the word is literally *written with light* — an image recorded by light.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[photograph]] | photo- (light) + graph (write/draw) → written with light | **Noun.** An image recorded on film or sensor by light; **verb** = take such an image. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

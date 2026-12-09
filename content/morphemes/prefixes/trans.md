@@ -21,3 +21,12 @@ aliases:
 ## How to read it
 
 When you spot *trans-*, look for two points: a starting side and a destination side. The root tells you what moves between them. In [[transport]], the root *port* means *carry* — carrying across the distance.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[transport]] | trans- (across) + port (carry) → carry across | **Verb.** Move people or goods from one place to another; **noun** = the system, vehicles or act of moving them. |
+| [[transmit]] | trans- (across) + mit (send) → send across | **Verb.** Pass on a signal, message or disease from one person or place to another. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

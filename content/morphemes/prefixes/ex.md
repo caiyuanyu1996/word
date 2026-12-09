@@ -22,3 +22,12 @@ aliases:
 ## How to read it
 
 Pair *ex-* with the root's action: in [[export]], the root *port* means *carry*, so the word is literally *carry out* — goods moving out across a border.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[export]] | ex- (out) + port (carry) → carry out | **Verb.** Send goods or services abroad for sale; **noun** = the goods sent, or the business of sending them. |
+| [[expose]] | ex- (out) + pos (put) → put out | **Verb.** Reveal something secret or hidden, or leave something uncovered and unprotected. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

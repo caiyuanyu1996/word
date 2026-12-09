@@ -21,3 +21,11 @@ aliases:
 ## How to read it
 
 Pair *pre-* with the root's action: in [[predict]], *dict* means *say*, so the word is literally *say before* — foretelling something ahead of it happening.
+
+## Words in this vault
+
+| Word | Parts | What it means |
+|---|---|---|
+| [[predict]] | pre- (before) + dict (say) → say before | **Verb.** Foretell or estimate a future event from evidence. |
+
+Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
