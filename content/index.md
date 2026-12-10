@@ -20,4 +20,4 @@ New word pages are created only when a video or article actually uses the word �
 
 ## Beyond vocabulary
 
-Grammar and pronunciation live in a separate site on purpose: [English Notes](https://en.caiyuanyu.cc/). Sentence structure, stress, and intonation link back here whenever a word is involved.
+Grammar lives on [English Notes](https://en.caiyuanyu.cc/); the sound layer — stress, rhythm, intonation, connected speech — lives on [Tone Notes](https://tone.caiyuanyu.cc/). They link back here whenever a word is involved.
