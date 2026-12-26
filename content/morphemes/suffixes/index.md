@@ -22,7 +22,8 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[or]] | person or thing that does | [[spectator]], [[tractor]], diver, sensor |
 | [[ist]] / [[ism]] | person / system of belief | physicist, realism |
 | [[ary]] | collection, place, person | [[dictionary]], library, secretary |
-| [[y]] | field of study / quality | [[biology]], geology, happy, difficulty |
+| [[y]] | field of study / quality | [[biology]], [[geology]], happy, difficulty |
+| [[graphy]] | field of writing, drawing, recording | [[geography]], biography, photography |
 
 ## Adjective suffixes
 

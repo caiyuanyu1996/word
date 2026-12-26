@@ -32,6 +32,9 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[dent]] — *dens*, tooth
 - [[fin]] — *finis*, end, boundary
 - [[morph]] — *morphe*, form, shape
+- [[geo]] — *ge*, earth, land
+- [[ply]] — *plicare*, to fold
+- [[attack]] — assault or aggressive action
 
 ## How families form
 

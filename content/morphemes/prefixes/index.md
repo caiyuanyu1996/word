@@ -46,6 +46,8 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[tele]] | far (Greek) | [[telegram]], telephone, telescope |
 | [[dia]] | across (Greek) | [[dialogue]], diameter, diagnosis |
 | [[bio]] | life (Greek) | [[biology]], biography, biodegradable |
+| [[multi]] | many | [[multiply]], multiple, multimedia |
+| [[counter]] | against, in return | [[counterattack]], counteroffer, countermeasure |
 
 ## Degree
 
