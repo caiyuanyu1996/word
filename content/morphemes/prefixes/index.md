@@ -14,12 +14,12 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 
 | Prefix | Meaning | Examples |
 |---|---|---|
-| un- | not | unfair, unable, unlikely |
-| in- / im- / il- / ir- | not | incorrect, impossible, illegal, irregular |
+| [[un]] | not | unfair, unable, unlikely |
+| [[in]] | into / not | incorrect, impossible, illegal, irregular |
 | non- | not, without | non-refundable, nonsense |
-| dis- | opposite, apart | disagree, disconnect |
-| mis- | wrongly | misunderstand, mislabel |
-| anti- | against | anti-fog, antibiotic |
+| [[dis]] | opposite, apart | disagree, disconnect |
+| [[mis]] | wrongly | misunderstand, mislabel |
+| [[anti]] | against | anti-fog, antibiotic |
 
 *in-* assimilates to the next consonant: **im**possible, **il**legal, **ir**regular.
 
@@ -30,7 +30,7 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[sub]] | under | [[subscribe]], [[subtract]], submarine, submerge |
 | super- | above, beyond | superstructure, supervise |
 | [[trans]] | across | [[transport]], [[transmit]], translate |
-| inter- | between | interact, international |
+| [[inter]] | between | interact, international |
 | intra- | within | intranet, intramuscular |
 | [[ex]] | out, former | [[export]], [[expose]], exhale, ex-manager |
 | [[pre]] / post- | before / after | [[predict]], preview, postpone |

@@ -23,6 +23,15 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[tract]] — *trahere*, to pull
 - [[graph]] — *graphein*, to write, draw
 - [[log]] — *logos*, word, reason, study
+- [[audi]] — *audire*, to hear
+- [[aud]] — *audere*, to dare
+- [[brev]] — *brevis*, short
+- [[cap]] — *capere*, to take, seize, hold
+- [[chron]] — *chronos*, time
+- [[corp]] — *corpus*, body
+- [[dent]] — *dens*, tooth
+- [[fin]] — *finis*, end, boundary
+- [[morph]] — *morphe*, form, shape
 
 ## How families form
 

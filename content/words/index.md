@@ -44,6 +44,29 @@ One page per word, and a page is created only when real content — a video, an 
 - [[dialogue]] — speech across
 - [[logic]] — of reason
 - [[biology]] — study of life
+- [[unfair]] — not fair
+- [[disconnect]] — break apart
+- [[misunderstand]] — understand wrongly
+- [[interact]] — act between
+- [[antibiotic]] — against harmful organisms
+- [[audience]] — people hearing
+- [[audacious]] — daring
+- [[brief]] — short
+- [[capture]] — take hold of
+- [[chronic]] — lasting over time
+- [[corporation]] — legal business body
+- [[dental]] — relating to teeth
+- [[finish]] — bring to an end
+- [[amorphous]] — without form
+- [[agreement]] — result of agreeing
+- [[darkness]] — state of being dark
+- [[clarity]] — quality of being clear
+- [[physicist]] — physics practitioner
+- [[realism]] — reality-based style
+- [[useful]] — full of use
+- [[useless]] — without use
+- [[dangerous]] — having danger
+- [[effective]] — producing the intended result
 
 ## What a word page contains
 
