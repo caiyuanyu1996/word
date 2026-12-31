@@ -35,3 +35,4 @@ Every row links to its own word page with the full breakdown and practice senten
 - [[pro]] — opposite / contrasting sense.
 - [[anti]] — closely related in meaning.
 - [[counter]] — closely related in meaning.
+- [[with]] — functional overlap: Germanic with- can mean against/back, as in withstand/withdraw.

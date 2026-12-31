@@ -29,3 +29,7 @@ Pair *with-* with the stem: *withstand* = *with* (against) + stand → stand aga
 | withstand | with- (against) + stand → stand against | **Verb.** Resist or endure pressure or attack. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[contra]] — functional overlap: with- can mean against or back (withstand, withdraw), close to Latin contra-/re-.

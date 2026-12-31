@@ -30,3 +30,7 @@ Pair *uni-* with the stem: in [[uniform]], *form* means *shape*, so the word is 
 | [[unite]] | uni- (one) + -ite (make) → make one | **Verb.** Join parts into one group; come together. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[tri]] — number-prefix family: uni- is one; tri- is three.

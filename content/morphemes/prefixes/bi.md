@@ -30,3 +30,7 @@ Pair *bi-* with the stem: in [[bilingual]], *lingu* means *tongue/language* and 
 | [[bilingual]] | bi- (two) + lingu (language) + -al → of two languages | **Adjective.** Able to speak two languages; written in two languages. |
 
 Every row links to its own word page with the full breakdown and practice sentences. Plain-text examples become pages when real content needs them.
+
+## See also
+
+- [[tri]] — number-prefix family: tri- is three; bi- is two.

@@ -29,3 +29,8 @@ Pair *tri-* with the stem: *triangle* = *tri* (three) + *angl* (corner) + *-e* �
 | triple | tri- (three) + plic (fold) + -e → threefold | **Adjective / Verb.** Three times as much; to make threefold. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[bi]] — number-prefix family: bi- is two and tri- is three.
+- [[uni]] — number-prefix family: uni- is one, bi- two, tri- three.

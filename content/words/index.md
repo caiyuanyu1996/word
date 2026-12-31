@@ -319,6 +319,14 @@ One page per word, and a page is created only when real content — a video, an 
 - [[percent]] — per hundred
 - [[dubious]] — full of doubt; questionable
 
+- [[midpoint]] — the middle point
+- [[paragraph]] — a marked section of writing
+- [[metaphor]] — meaning carried across; a comparison
+- [[catalog]] — a counted list of items
+- [[vice-president]] — deputy to the president
+- [[ambiguous]] — open to two meanings; unclear
+- [[ultrasonic]] — using sound beyond hearing
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page
