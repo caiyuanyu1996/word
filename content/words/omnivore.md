@@ -10,7 +10,7 @@ description: An animal or person that eats both plant and animal food.
 
 ## Parts
 
-[[omni]] (all) + vor (eat) → **eater of all**.
+[[omni]] (all) + [[vor]] (eat) → **eater of all**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ description: An animal or person that eats both plant and animal food.
 
 ## Word family
 
-Prefix entry: [[omni]].
+Prefix entry: [[omni]], root entry: [[vor]].

@@ -223,6 +223,12 @@ One page per word, and a page is created only when real content — a video, an 
 - [[membership]] — status of belonging to a group
 - [[freedom]] — state of being free
 - [[kingdom]] — a realm or domain
+- [[devour]] — swallow up; consume eagerly
+- [[telescope]] — instrument for seeing distant objects
+- [[omnipotent]] — having all power
+- [[potent]] — powerful; strong in effect
+- [[television]] — device for moving images and sound
+- [[capitalism]] — system of private ownership and trade
 
 ## What a word page contains
 

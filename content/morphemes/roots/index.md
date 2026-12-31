@@ -59,6 +59,9 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[anthrop]] — *anthrōpos*, human being
 - [[memor]] — *memor*, mindful, remembering
 - [[tend]] — *tendere*, to stretch, reach toward
+- [[vor]] — *vorare*, to eat, devour
+- [[scop]] — *skopein*, to look, watch
+- [[pot]] — *posse*, to be able, have power
 
 ## How families form
 

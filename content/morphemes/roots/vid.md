@@ -21,6 +21,7 @@ aliases:
 | [[visible]] | vis (see) + -ible (can be) | can be seen | able to be seen |
 | [[visit]] | vis (see) + -it | go to see | go to see a place or person |
 | [[evidence]] | e- (out) + vid (see) + -ence | thing seen out | facts that show whether something is true |
+| [[television]] | tele (far) + vis (see) + -ion | seeing from far | a device or system that sends moving images and sound |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.
 
