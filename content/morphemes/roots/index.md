@@ -45,6 +45,18 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[cred]] — *credere*, to believe, trust
 - [[fac]] — *facere*, to make, do
 - [[capit]] — *caput*, head
+- [[act]] — *agere*, to do, drive
+- [[gen]] — *genus*, birth, kind
+- [[loc]] — *locus*, place
+- [[pict]] — *pingere*, to paint
+- [[press]] — *premere*, to press
+- [[sens]] — *sentire*, to feel
+- [[spir]] — *spirare*, to breathe
+- [[terr]] — *terra*, earth, land
+- [[ven]] — *venire*, to come
+- [[viv]] — *vivere*, to live
+- [[phon]] — *phōnē*, sound
+- [[anthrop]] — *anthrōpos*, human being
 
 ## How families form
 

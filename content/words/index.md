@@ -166,6 +166,41 @@ One page per word, and a page is created only when real content — a video, an 
 - [[deepen]] — make or become deeper
 - [[carefully]] — in a careful way
 - [[credible]] — can be believed
+- [[action]] — something done; a movement
+- [[active]] — moving; taking part
+- [[agent]] — person or thing that acts
+- [[react]] — respond to a stimulus
+- [[general]] — affecting everyone; not specific
+- [[generate]] — bring into being; produce
+- [[genre]] — a kind or category
+- [[local]] — tied to one nearby area
+- [[locate]] — find where something is
+- [[locality]] — the area around a spot
+- [[picture]] — a visual image
+- [[pictorial]] — made up of pictures
+- [[pressure]] — force over an area; strain
+- [[express]] — say or show clearly
+- [[impress]] — leave a strong mark
+- [[sense]] — a meaning; a perception
+- [[consent]] — agreement; shared permission
+- [[sentiment]] — a thought coloured by feeling
+- [[spirit]] — inner quality of a person or team
+- [[inspire]] — fill with an idea or motivation
+- [[conspire]] — plan a secret agreement
+- [[terrain]] — the shape of the ground
+- [[territory]] — an area under control
+- [[terrestrial]] — living or happening on land
+- [[event]] — a planned or notable happening
+- [[prevent]] — stop something before it happens
+- [[convene]] — gather for a meeting
+- [[vivid]] — bright; easy to picture
+- [[survive]] — continue after a danger
+- [[revive]] — bring back interest or energy
+- [[telephone]] — device for distant speech
+- [[microphone]] — device that collects the voice
+- [[symphony]] — sounds arranged together
+- [[anthropology]] — study of people and cultures
+- [[philanthropic]] — giving to the good of others
 
 ## What a word page contains
 

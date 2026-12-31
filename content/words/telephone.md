@@ -10,7 +10,7 @@ description: Sound carried from far; a device for distant speech.
 
 ## Parts
 
-[[tele]] (far) + phon (sound) → **sound from far away**.
+[[tele]] (far) + [[phon]] (sound) → **sound from far away**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ description: Sound carried from far; a device for distant speech.
 
 ## Word family
 
-Prefix entry: [[tele]].
+Prefix entry: [[tele]], root entry: [[phon]].
