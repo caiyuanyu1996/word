@@ -278,6 +278,27 @@ One page per word, and a page is created only when real content — a video, an 
 - [[preserve]] — keep safe or unchanged
 - [[decline]] — bend down; decrease; refuse politely
 
+- [[record]] — bring back to mind; store information
+- [[culture]] — cultivated ways of life; cultivation
+- [[donate]] — give as a gift
+- [[confirm]] — make firmly certain
+- [[modify]] — change slightly to fit
+- [[probable]] — likely; able to be proved
+- [[certify]] — confirm officially as certain
+- [[criminal]] — a person connected with a crime
+- [[dynamic]] — energetic and changing
+- [[equal]] — on the same level
+- [[conflict]] — a striking together; clash
+- [[inhabit]] — live within a place
+- [[elevate]] — lift up; raise the level
+- [[outline]] — outer line; a rough plan
+- [[commute]] — travel back and forth; change
+- [[compel]] — drive strongly; force
+- [[admire]] — look at with wonder and approval
+- [[epidermis]] — the outer layer of skin
+- [[dormitory]] — a place for sleeping
+- [[translucent]] — letting some light through
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page

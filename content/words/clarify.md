@@ -10,7 +10,7 @@ description: Make clear; remove confusion from an idea.
 
 ## Parts
 
-clar (clear) + [[ify]] (make) → **make clear**.
+[[clar]] (clear) + [[ify]] (make) → **make clear**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ clar (clear) + [[ify]] (make) → **make clear**.
 
 ## Word family
 
-Suffix entry: [[ify]].
+Root entry: [[clar]]. Suffix entry: [[ify]].
