@@ -37,6 +37,11 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[ician]] | specialist in a field | musician, electrician, physician |
 | [[logy]] | field of study | [[biology]], geology, psychology |
 | [[itude]] | state, quality | attitude, latitude, magnitude |
+| [[atory]] | place for / relating to | laboratory, observatory, dormitory |
+| [[eer]] | person engaged in | engineer, volunteer, pioneer |
+| [[ics]] | branch of study | physics, economics, politics |
+| [[oid]] | resembling, like | asteroid, humanoid, paranoid |
+| [[th]] | state, quality / order | growth, width, strength; fourth, fifth |
 
 ## Adjective suffixes
 
@@ -49,6 +54,9 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[less]] | without | waterproof, useless |
 | [[ous]] | having the quality | dangerous, porous |
 | [[ive]] | tending to | effective, corrosive |
+| [[etic]] | relating to, having the nature | energetic, athletic, cosmetic |
+| [[ine]] | like / relating to; substance | feminine, genuine, medicine |
+| [[some]] | full of, causing | troublesome, wholesome, lonesome |
 
 ## Verb and adverb suffixes
 

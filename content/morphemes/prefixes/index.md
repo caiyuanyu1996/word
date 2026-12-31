@@ -65,6 +65,14 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[post]] | after, behind | postpone, postscript, postwar |
 | [[semi]] | half | semicircle, semiconductor, semiannual |
 | [[tri]] | three | triangle, tricycle, triple |
+| [[ambi]] | both, around | ambiguous, ambient, ambidextrous |
+| [[epi]] | upon, after, among | epilogue, episode, epidemic |
+| [[hyper]] | over, beyond, excessive | hyperactive, hyperbole, hypertension |
+| [[hypo]] | under, below | hypothesis, hypodermic, hypothermia |
+| [[meta]] | beyond, change, about | metaphor, metabolism, metadata |
+| [[neo]] | new | neon, neologism, neonatal |
+| [[poly]] | many | polygon, polyglot, polyester |
+| [[ultra]] | beyond, extremely | ultraviolet, ultrasound, ultra-modern |
 
 ## Degree
 

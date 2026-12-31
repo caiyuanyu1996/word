@@ -82,6 +82,24 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[medi]] — *medius*, middle
 - [[mort]] — *mors, mortis*, death
 - [[nov]] — *novus*, new
+- [[alt]] — *altus*, high
+- [[anim]] — *animus*, life, mind
+- [[ann]] — *annus*, year
+- [[capt]] — *capere*, take, seize
+- [[cent]] — *centum*, hundred
+- [[civ]] — *civis*, citizen
+- [[clar]] — *clarus*, clear, bright
+- [[clud]] — *claudere*, shut, close
+- [[dem]] — *demos*, the people
+- [[dign]] — *dignus*, worthy
+- [[flect]] — *flectere*, bend, turn
+- [[frag]] — *frangere*, break
+- [[hydr]] — *hydor*, water
+- [[leg]] — *lex, legis*, law
+- [[liber]] — *liber*, free
+- [[liter]] — *littera*, letter, written character
+- [[loqu]] — *loqui*, speak
+- [[luc]] — *lux, lucis*, light
 
 ## How families form
 

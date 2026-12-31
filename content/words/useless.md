@@ -26,4 +26,4 @@ use + [[less]] (without) → **without use**.
 
 ## Word family
 
-Suffix entry: [[less]]. Compare [[useful]].
+Suffix entry: [[less]]. Compare useful.
