@@ -56,6 +56,7 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[syn]] | together, with | [[synchronize]], [[symphony]], synonym |
 | [[auto]] | self, by itself | [[automatic]], [[autobiography]], autonomy |
 | [[uni]] | one | [[uniform]], [[unite]], unicorn |
+| [[bi]] | two, twice | bicycle, [[bilingual]], biannual |
 | [[fore]] | before, ahead | [[foresee]], [[forecast]], forehead |
 | [[ab]] | away, off, not | absent, abnormal, abstract |
 | [[circum]] | around | circumstance, circulate, circuit |

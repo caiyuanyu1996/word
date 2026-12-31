@@ -257,6 +257,27 @@ One page per word, and a page is created only when real content — a video, an 
 - [[punctual]] — on time
 - [[option]] — a choice
 
+- [[immediate]] — with no middle step; instant
+- [[critical]] — decisive; relating to judgment
+- [[illiterate]] — unable to read; lacking basic knowledge
+- [[bilingual]] — using two languages
+- [[coherent]] — logically connected; sticking together
+- [[elaborate]] — worked out in detail
+- [[segregate]] — set apart from the group
+- [[excavate]] — dig out of the ground
+- [[desolate]] — completely alone and empty
+- [[navigate]] — find the way; move through a site
+- [[calculate]] — compute a number
+- [[durable]] — able to last and resist wear
+- [[dignity]] — the state of being worthy of respect
+- [[current]] — running now; present; a flow
+- [[ordinary]] — following the usual order; normal
+- [[annual]] — yearly
+- [[central]] — at the center; main
+- [[signal]] — a mark or sign carrying a message
+- [[preserve]] — keep safe or unchanged
+- [[decline]] — bend down; decrease; refuse politely
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page
