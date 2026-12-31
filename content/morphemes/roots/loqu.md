@@ -35,4 +35,4 @@ An **eloquent** speaker speaks **well**; a **loquacious** one speaks a lot.
 ## See also
 
 - [[dict]] — closely related in meaning.
-- [[or]] — closely related in meaning.
+- [[ora|or]] — closely related in meaning.

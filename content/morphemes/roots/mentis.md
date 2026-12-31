@@ -1,5 +1,5 @@
 ---
-title: "Root: ment"
+title: "Root: ment (mind)"
 publish: true
 date: 2026-12-31
 tags:
@@ -7,7 +7,8 @@ tags:
   - root
   - latin
 aliases:
-  - ment
+  - mentis
+  - ment-
 ---
 
 **ment** comes from Latin *mens, mentis*, "mind, thought". One root, one image: the thinking mind.
@@ -16,7 +17,7 @@ aliases:
 
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
-| mental | ment (mind) + -al → of the mind | relating to the mind | done by the mind; relating to mental health |
+| [[mental]] | ment (mind) + -al → of the mind | relating to the mind | done by the mind; relating to mental health |
 | mention | ment (mind) + -ion → bring to mind | speak of briefly | refer to briefly |
 | comment | com- (together) + ment (mind) → shared thought | a remark | an opinion or note added to a text |
 | demented | de- (away) + ment (mind) + -ed → mind taken away | insane | behaving irrationally; mad |

@@ -383,6 +383,15 @@ One page per word, and a page is created only when real content — a video, an 
 - [[polygon]] — [[poly]] (many) + [[gon]] (angle) → many angles.
 - [[illicit]] — [[in|il-]] (not) + [[lic]] (allowed) → not allowed.
 
+- [[mental]] — of the mind
+- [[oral]] — spoken; of the mouth
+- [[dimension]] — a measured extent
+- [[monitor]] — one that watches or warns
+- [[human]] — relating to people
+- [[cosmic]] — of the universe
+- [[curve]] — a line that bends
+- [[anarchy]] — without a ruler
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page

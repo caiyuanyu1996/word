@@ -10,7 +10,7 @@ description: Without a clear shape or structure.
 
 ## Parts
 
-a- (without) + [[morph]] (form) + [[ous]] (having the quality of) → **without form**.
+[[an-not|a-]] (without) + [[morph]] (form) + [[ous]] (having the quality of) → **without form**.
 
 ## Meaning
 

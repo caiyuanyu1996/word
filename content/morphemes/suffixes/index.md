@@ -16,6 +16,7 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 |---|---|---|
 | [[ion]] / -sion | the act or result | [[position]], [[dictionary]], production, decision |
 | [[ment]] | result, state | equipment, agreement |
+| [[an]] | relating to; a person from | [[human]], urban, American |
 | [[ness]] | quality | darkness, effectiveness |
 | [[ity]] | quality, state | clarity, reliability |
 | [[ence]] | state, action | [[audience]], performance, difference |

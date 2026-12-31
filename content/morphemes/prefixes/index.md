@@ -94,7 +94,7 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[supra]] | above, over, beyond | supranational, supraorbital, supramaximal |
 | [[vice]] | deputy, in place of | vice-president, viceroy, vice-chair |
 | [[out]] | outside, surpassing | outline, outlet, outnumber |
-| [[an]] | without, not | anonymous, amorphous, atypical |
+| [[an-not|an-]] | without, not | anonymous, amorphous, atypical |
 | [[over]] | above, beyond, too much | overlook, overwork, overestimate |
 | [[under]] | below, not enough | underline, underground, underestimate |
 | [[se]] | apart, away | separate, seclude, select |

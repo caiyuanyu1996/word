@@ -125,7 +125,7 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[memor]] — *memor*, mindful, remembering
 - [[mend]] — *mendare*, entrust; repair
 - [[mens]] — *metiri*, measure
-- [[ment]] — *mens, mentis*, mind
+- [[mentis|ment]] — *mens, mentis*, mind
 - [[merc]] — goods; to trade
 - [[metr]] — to measure
 - [[migr]] — *migrare*, move, migrate
@@ -150,7 +150,7 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[numer]] — *numerus*, number
 - [[oper]] — *opus*, work
 - [[opt]] — *optare*, choose, wish
-- [[or]] — *orare*, speak, pray
+- [[ora|or]] — *orare*, speak, pray
 - [[ord]] — *ordo*, row, order
 - [[orn]] — to adorn, to equip
 - [[pac]] — *pax*, peace

@@ -1,5 +1,5 @@
 ---
-title: "Root: or"
+title: "Root: or (speak, pray)"
 publish: true
 date: 2026-12-31
 tags:
@@ -7,8 +7,8 @@ tags:
   - root
   - latin
 aliases:
-  - or
   - ora
+  - or-
 ---
 
 **or** (variant **ora**) comes from Latin *orare*, "to speak, pray". One root, one image: speaking in public or in prayer.
@@ -17,7 +17,7 @@ aliases:
 
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
-| oral | or (speak) + -al → spoken | by the mouth | spoken aloud; relating to the mouth |
+| [[oral]] | or (speak) + -al → spoken | by the mouth | spoken aloud; relating to the mouth |
 | orator | or (speak) + -ator (person) → public speaker | a skilled speaker | a person who speaks publicly well |
 | oracle | or (speak) + -acle → a spoken reply | a divine answer | a source of wise prophecy; a shrine |
 | adore | ad- (toward) + or (pray) → pray to | love deeply | worship; love greatly |

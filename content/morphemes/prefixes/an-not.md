@@ -7,7 +7,8 @@ tags:
   - prefix
   - greek
 aliases:
-  - an
+  - an-not
+  - an-
   - a-
 ---
 
