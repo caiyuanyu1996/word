@@ -48,6 +48,12 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[ite]] | person / mineral / compound | socialite, graphite, granite |
 | [[icity]] | quality or state | electricity, velocity, elasticity |
 | [[osis]] | condition, process, disease | diagnosis, hypnosis, osmosis |
+| [[ance]] | action, state, quality | appearance, importance, acceptance |
+| [[age]] | action, result, collection, charge | passage, storage, baggage |
+| [[ling]] | little, young | duckling, sapling, fledgling |
+| [[metry]] | art of measuring | geometry, symmetry, telemetry |
+| [[ster]] | person engaged in an activity | youngster, gangster, trickster |
+| [[ways]] | direction, manner | sideways, lengthways, crossways |
 
 ## Adjective suffixes
 
@@ -64,6 +70,8 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[ine]] | like / relating to; substance | feminine, genuine, medicine |
 | [[some]] | full of, causing | troublesome, wholesome, lonesome |
 | [[fold]] | times, multiplied by | twofold, manifold, tenfold |
+| [[ile]] | liable to, tending to | fragile, mobile, agile |
+| [[esque]] | in the style of, resembling | picturesque, grotesque, statuesque |
 
 ## Verb and adverb suffixes
 

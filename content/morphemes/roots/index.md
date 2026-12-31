@@ -118,6 +118,24 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[lat]] — *latus*, carried, borne
 - [[magn]] — *magnus*, great, large
 - [[nat]] — *nasci*, be born
+- [[calc]] — *calx*, limestone, pebble
+- [[cav]] — *cavus*, hollow
+- [[celer]] — *celer*, swift
+- [[centr]] — *kentron*, centre
+- [[cert]] — *certus*, fixed, sure
+- [[claim]] — *clamare*, cry out
+- [[clin]] — *clinare*, bend, lean
+- [[creat]] — *creare*, make, bring forth
+- [[crit]] — *krinein*, judge, decide
+- [[culp]] — *culpa*, fault, blame
+- [[cult]] — *colere*, till, worship
+- [[dyn]] — *dynamis*, power
+- [[firm]] — *firmus*, strong, fixed
+- [[flict]] — *fligere*, strike
+- [[flor]] — *flos*, flower
+- [[her]] — *haerere*, stick, cling
+- [[labor]] — *labor*, work, toil
+- [[lav]] — *lavare*, wash
 
 ## How families form
 

@@ -81,6 +81,14 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[homo]] | same, alike | homogeneous, homophone, homonym |
 | [[peri]] | around, about, near | perimeter, peripheral, periscope |
 | [[pseudo]] | false, pretended | pseudonym, pseudoscience, pseudo-event |
+| [[infra]] | below, beneath | infrastructure, infrared, infrasonic |
+| [[iso]] | equal, same | isolate, isotope, isometric |
+| [[macro]] | large, long-scale | macroscopic, macroeconomics, macro lens |
+| [[pan]] | all, every, whole | pandemic, panorama, pantheon |
+| [[proto]] | first, original | prototype, protocol, protoplasm |
+| [[supra]] | above, over, beyond | supranational, supraorbital, supramaximal |
+| [[vice]] | deputy, in place of | vice-president, viceroy, vice-chair |
+| [[out]] | outside, surpassing | outline, outlet, outnumber |
 
 ## Degree
 
