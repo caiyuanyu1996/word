@@ -38,6 +38,9 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[re]] | again, back | [[reverse]], [[respect]], rebuild, return |
 | [[com]] | together | [[convert]], [[compose]], [[conduct]], connect |
 | [[contra]] | against | [[contradict]], contrast, controversy |
+| [[ob]] | against, toward, in front (oc/of/op) | [[object]], oppose, obstruct |
+| [[retro]] | back, backward | [[retrospect]], retrofit, retrograde |
+| [[be]] | about, make, completely (Germanic) | belittle, besiege, bewilder |
 | [[de]] | down, away | [[describe]], descend, detach |
 | [[in]] | into / not | [[inspect]], include, impossible, illegal |
 | [[ad]] | to, toward | [[attract]], [[admit]], accept, affect |

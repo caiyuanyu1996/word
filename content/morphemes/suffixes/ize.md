@@ -7,8 +7,9 @@ tags:
   - suffix
   - greek
 aliases:
-  - -ize
   - -ise
+  - -ize
+  - ise
 ---
 
 **-ize** (British spelling **-ise**) forms verbs meaning **to make, to become, or to treat in the named way**. It is one of the most productive verb endings in English.

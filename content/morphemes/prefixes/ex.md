@@ -7,8 +7,9 @@ tags:
   - prefix
   - latin
 aliases:
-  - ex-
   - e-
+  - ef
+  - ex-
 ---
 
 **ex-** means **out, out of**, and by extension **former** (someone who has moved out of a role). Before certain consonants it shortens to *e-*, and it assimilates as *ef-* before *f*.

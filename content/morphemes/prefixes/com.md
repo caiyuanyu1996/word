@@ -7,11 +7,15 @@ tags:
   - prefix
   - latin
 aliases:
-  - com
-  - con-
-  - col-
-  - cor-
+  - co
   - co-
+  - col
+  - col-
+  - com
+  - con
+  - con-
+  - cor
+  - cor-
 ---
 
 **com-** means **together, with**. It assimilates before certain consonants: *con-* before most, *col-* before l, *cor-* before r, *co-* before vowels and h.

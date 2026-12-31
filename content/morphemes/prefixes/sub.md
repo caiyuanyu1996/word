@@ -8,8 +8,11 @@ tags:
   - latin
 aliases:
   - sub
+  - suc
   - suc-
+  - suf
   - suf-
+  - sug
   - sug-
   - sup-
 ---

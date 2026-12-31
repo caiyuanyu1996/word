@@ -33,3 +33,4 @@ Every row links to its own word page with the full breakdown. The plain-text exa
 ## See also
 
 - [[ette]] — closely related in meaning.
+- [[let]] — another diminutive suffix meaning little.

@@ -44,6 +44,7 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[th]] | state, quality / order | growth, width, strength; fourth, fifth |
 | [[ess]] | female person | actress, waitress, princess |
 | [[ette]] | little, small | cigarette, kitchenette, novelette |
+| [[let]] | little, small (diminutive) | booklet, piglet, leaflet |
 | [[ier]] | person who deals with | cashier, financier, brigadier |
 | [[ite]] | person / mineral / compound | socialite, graphite, granite |
 | [[icity]] | quality or state | electricity, velocity, elasticity |

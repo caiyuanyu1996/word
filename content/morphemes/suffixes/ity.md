@@ -9,6 +9,7 @@ tags:
 aliases:
   - -ity
   - -ty
+  - ty
 ---
 
 **-ity** (variant **-ty**) turns an adjective into a noun meaning **the quality, state, or degree of** that adjective.

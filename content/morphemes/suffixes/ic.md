@@ -9,6 +9,7 @@ tags:
 aliases:
   - -ic
   - -ical
+  - ical
 ---
 
 **-ic** forms adjectives meaning **relating to, having the quality of** the stem; it can also turn the stem into a noun (logic, magic).

@@ -9,6 +9,7 @@ tags:
 aliases:
   - -al
   - -ical
+  - ar
 ---
 
 **-al** forms adjectives meaning **relating to, connected with** the stem. A separate noun use turns the adjective into "the act of" (removal, proposal).

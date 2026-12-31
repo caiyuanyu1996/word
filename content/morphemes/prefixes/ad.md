@@ -7,11 +7,18 @@ tags:
   - prefix
   - latin
 aliases:
-  - ad
+  - ac
   - ac-
+  - ad
+  - af
   - af-
+  - ag
   - ag-
+  - ap
   - ap-
+  - ar
+  - as
+  - at
   - at-
 ---
 

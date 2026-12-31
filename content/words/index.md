@@ -327,6 +327,9 @@ One page per word, and a page is created only when real content — a video, an 
 - [[ambiguous]] — open to two meanings; unclear
 - [[ultrasonic]] — using sound beyond hearing
 
+- [[object]] — thrown before you; a thing or aim
+- [[retrospect]] — a look back at the past
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page

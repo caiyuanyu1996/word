@@ -8,6 +8,7 @@ tags:
 aliases:
   - -able
   - -ible
+  - ible
 ---
 
 **-able** (and its variant **-ible** after Latin-bound stems) forms adjectives meaning **can be done, fit to be done, or worthy of being acted on**.

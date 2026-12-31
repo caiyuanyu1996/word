@@ -31,3 +31,7 @@ Pair *en-* with the stem: *enable* = *en* (make) + able → make able. Before b/
 | empower | em- (make) + power → give power | **Verb.** Give authority or confidence to. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[be]] — similar 'make/cause into' function (Germanic be- cousin).

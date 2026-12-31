@@ -7,9 +7,13 @@ tags:
   - suffix
   - latin
 aliases:
-  - -tion
-  - -sion
   - -ion
+  - -sion
+  - -tion
+  - ation
+  - ition
+  - sion
+  - tion
 ---
 
 **-ion** (variants **-tion**, **-sion**) forms nouns meaning **the act, result, or state of** the verb it attaches to.

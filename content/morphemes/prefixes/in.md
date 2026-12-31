@@ -7,9 +7,12 @@ tags:
   - prefix
   - latin
 aliases:
-  - in
-  - im-
+  - il
   - il-
+  - im
+  - im-
+  - in
+  - ir
   - ir-
 ---
 
