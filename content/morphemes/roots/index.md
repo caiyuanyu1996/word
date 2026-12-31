@@ -154,6 +154,24 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[patr]] — *pater*, father
 - [[ped]] — *pes*, foot
 - [[pel]] — *pellere*, drive, push
+- [[caus]] — *causa*, cause, reason
+- [[crim]] — *crimen*, charge, crime
+- [[cub]] — *cubare*, lie down
+- [[dub]] — *dubius*, doubtful
+- [[fall]] — *fallere*, deceive, err
+- [[ferv]] — *fervere*, boil, glow
+- [[libr]] — *liber*, book
+- [[line]] — *linea*, linen thread, line
+- [[lingu]] — *lingua*, tongue, language
+- [[lud]] — *ludere*, play, deceive
+- [[mand]] — *mandare*, entrust, order
+- [[mar]] — *mare*, sea
+- [[matr]] — *mater*, mother
+- [[migr]] — *migrare*, move, migrate
+- [[min]] — *minuere*, lessen, small
+- [[mov]] — *movere*, move
+- [[nav]] — *navis*, ship
+- [[opt]] — *optare*, choose, wish
 
 ## How families form
 
