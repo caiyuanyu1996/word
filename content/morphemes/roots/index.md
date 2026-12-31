@@ -100,6 +100,24 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[liter]] — *littera*, letter, written character
 - [[loqu]] — *loqui*, speak
 - [[luc]] — *lux, lucis*, light
+- [[amor]] — *amor, amare*, love
+- [[arch]] — *archos*, first, chief, ruler
+- [[cid]] — *caedere*, cut, kill
+- [[cogn]] — *cognoscere*, know
+- [[cosm]] — *kosmos*, order, world
+- [[curv]] — *curvare*, bend, curve
+- [[derm]] — *derma*, skin
+- [[dom]] — *domus* house, *dominus* master
+- [[don]] — *donare*, give
+- [[dorm]] — *dormire*, sleep
+- [[err]] — *errare*, wander, mistake
+- [[fus]] — *fundere*, pour, melt
+- [[greg]] — *grex*, flock, group
+- [[habit]] — *habere*, have, hold, dwell
+- [[hum]] — *humus*, earth, ground
+- [[lat]] — *latus*, carried, borne
+- [[magn]] — *magnus*, great, large
+- [[nat]] — *nasci*, be born
 
 ## How families form
 

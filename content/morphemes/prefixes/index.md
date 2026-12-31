@@ -73,6 +73,14 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[neo]] | new | neon, neologism, neonatal |
 | [[poly]] | many | polygon, polyglot, polyester |
 | [[ultra]] | beyond, extremely | ultraviolet, ultrasound, ultra-modern |
+| [[cata]] | down, against, thoroughly | catastrophe, catalogue, cataract |
+| [[dys]] | bad, difficult, abnormal | dysfunction, dyslexia, dyspepsia |
+| [[equi]] | equal, same, even | equator, equilibrium, equivocal |
+| [[hemi]] | half | hemisphere, hemicycle, hemiplegia |
+| [[hetero]] | other, different | heterogeneous, heterosexual, heterodox |
+| [[homo]] | same, alike | homogeneous, homophone, homonym |
+| [[peri]] | around, about, near | perimeter, peripheral, periscope |
+| [[pseudo]] | false, pretended | pseudonym, pseudoscience, pseudo-event |
 
 ## Degree
 

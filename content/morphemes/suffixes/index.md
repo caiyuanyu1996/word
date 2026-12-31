@@ -42,6 +42,12 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[ics]] | branch of study | physics, economics, politics |
 | [[oid]] | resembling, like | asteroid, humanoid, paranoid |
 | [[th]] | state, quality / order | growth, width, strength; fourth, fifth |
+| [[ess]] | female person | actress, waitress, princess |
+| [[ette]] | little, small | cigarette, kitchenette, novelette |
+| [[ier]] | person who deals with | cashier, financier, brigadier |
+| [[ite]] | person / mineral / compound | socialite, graphite, granite |
+| [[icity]] | quality or state | electricity, velocity, elasticity |
+| [[osis]] | condition, process, disease | diagnosis, hypnosis, osmosis |
 
 ## Adjective suffixes
 
@@ -57,6 +63,7 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[etic]] | relating to, having the nature | energetic, athletic, cosmetic |
 | [[ine]] | like / relating to; substance | feminine, genuine, medicine |
 | [[some]] | full of, causing | troublesome, wholesome, lonesome |
+| [[fold]] | times, multiplied by | twofold, manifold, tenfold |
 
 ## Verb and adverb suffixes
 
@@ -66,6 +73,7 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 - [[ate]] — make/cause: [[generate]], [[activate]], separate
 - [[ly]] — manner: [[carefully]] (but note *friendly* is an adjective)
 - [[ward]] — direction toward: forward, backward, upward
+- [[wise]] — manner, direction, aspect: otherwise, clockwise, lengthwise
 
 ## Suffixes move the stress
 
