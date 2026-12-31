@@ -29,5 +29,6 @@ In [[vertical]], the root *vert* means *turn*, and *-al* marks the adjective: re
 | [[vertical]] | vert (turn) + -al (relating to) → relating to an upright turn | **Adjective.** At right angles to the ground; straight up and down, upright. Opposite: horizontal. |
 | [[natural]] | natur- (nature) + -al (relating to) → relating to nature | **Adjective.** Existing in or coming from nature; not artificial. |
 | [[coastal]] | coast (seaside edge) + -al (relating to) → relating to the coast | **Adjective.** Relating to the coast or land next to the sea. |
+| [[thermal]] | therm (heat) + -al (relating to) → relating to heat | **Adjective.** Relating to heat; designed to hold or move heat. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

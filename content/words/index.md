@@ -229,6 +229,12 @@ One page per word, and a page is created only when real content — a video, an 
 - [[potent]] — powerful; strong in effect
 - [[television]] — device for moving images and sound
 - [[capitalism]] — system of private ownership and trade
+- [[carnivore]] — animal that eats mainly meat
+- [[science]] — knowledge built from observation and testing
+- [[conscience]] — inner sense of right and wrong
+- [[thermal]] — relating to heat; retaining body heat
+- [[aquarium]] — tank or building holding water for fish
+- [[astronomy]] — science of stars, planets and space
 
 ## What a word page contains
 

@@ -62,6 +62,11 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[vor]] — *vorare*, to eat, devour
 - [[scop]] — *skopein*, to look, watch
 - [[pot]] — *posse*, to be able, have power
+- [[carn]] — *carnis*, flesh, meat
+- [[sci]] — *scire*, to know
+- [[therm]] — *therme*, heat
+- [[aqu]] — *aqua*, water
+- [[astr]] — *astron*, star
 
 ## How families form
 

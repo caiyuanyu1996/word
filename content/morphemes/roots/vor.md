@@ -19,7 +19,7 @@ aliases:
 |---|---|---|---|
 | [[omnivore]] | [[omni]] (all) + vor (eat) → eater of all | eater of all matter | an animal that eats both plant and animal food |
 | [[devour]] | [[de]] (down) + vour (eat) → eat down | swallow up; consume eagerly |
-| carnivore | carn (meat) + vor (eat) → meat eater | an animal that eats meat |
+| [[carnivore]] | [[carn]] (flesh) + vor (eat) → flesh eater | an animal that eats mainly meat |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.
 
