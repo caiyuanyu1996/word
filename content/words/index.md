@@ -236,6 +236,27 @@ One page per word, and a page is created only when real content — a video, an 
 - [[aquarium]] — tank or building holding water for fish
 - [[astronomy]] — science of stars, planets and space
 
+- [[recognize]] — know again; identify
+- [[illegal]] — not lawful
+- [[abnormal]] — away from the normal standard
+- [[immigrant]] — person moving into a country
+- [[immortal]] — not subject to death
+- [[submarine]] — under the sea; an underwater vessel
+- [[cooperate]] — work together
+- [[reflection]] — image bent back; careful thought
+- [[comfortable]] — giving ease and comfort
+- [[procedure]] — an established process
+- [[exclusive]] — shutting others out; limited
+- [[consequence]] — a result that follows
+- [[psychology]] — study of the mind
+- [[sympathy]] — sharing another's feeling
+- [[associate]] — connect in the mind; partner
+- [[dependent]] — relying on something else
+- [[innumerable]] — too many to count
+- [[civilian]] — a non-military citizen
+- [[punctual]] — on time
+- [[option]] — a choice
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page
