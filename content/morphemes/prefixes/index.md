@@ -28,7 +28,7 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | Prefix | Meaning | Examples |
 |---|---|---|
 | [[sub]] | under | [[subscribe]], [[subtract]], submarine, submerge |
-| [[super]] | above, beyond | [[supervise]], superstructure, surface |
+| [[super]] | above, beyond | [[supervise]], superstructure, supernatural |
 | [[trans]] | across | [[transport]], [[transmit]], translate |
 | [[inter]] | between | interact, international |
 | intra- | within | intranet, intramuscular |
@@ -47,9 +47,15 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[dia]] | across (Greek) | [[dialogue]], diameter, diagnosis |
 | [[bio]] | life (Greek) | [[biology]], biography, biodegradable |
 | [[multi]] | many | [[multiply]], multiple, multimedia |
+| [[mono]] | one, single | [[monologue]], monopoly, monochrome |
 | [[counter]] | against, in return | [[counterattack]], counteroffer, countermeasure |
 | [[extra]] | outside, beyond | [[extraordinary]], extraterrestrial |
 | [[bene]] | well, good | [[benefit]], benevolent |
+| [[sur]] | over, above | [[survive]], [[surface]], surpass |
+| [[syn]] | together, with | [[synchronize]], [[symphony]], synonym |
+| [[auto]] | self, by itself | [[automatic]], [[autobiography]], autonomy |
+| [[uni]] | one | [[uniform]], [[unite]], unicorn |
+| [[fore]] | before, ahead | [[foresee]], [[forecast]], forehead |
 
 ## Degree
 

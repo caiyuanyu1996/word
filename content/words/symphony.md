@@ -10,7 +10,7 @@ description: A large orchestral piece; sounds arranged together.
 
 ## Parts
 
-sym (together) + [[phon]] (sound) + [[y]] (field) → **sounds together**.
+[[syn]] (together, variant sym) + [[phon]] (sound) + [[y]] (field) → **sounds together**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ sym (together) + [[phon]] (sound) + [[y]] (field) → **sounds together**.
 
 ## Word family
 
-Root entry: [[phon]], suffix entry: [[y]].
+Prefix entry: [[syn]], root entry: [[phon]], suffix entry: [[y]].

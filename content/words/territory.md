@@ -10,7 +10,7 @@ description: An area under control; a sales zone.
 
 ## Parts
 
-[[terr]] (land) + -itor + [[y]] (field) → **land belonging to a group**.
+[[terr]] (land) + [[ory]] (place/sphere) → **land belonging to a group**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ description: An area under control; a sales zone.
 
 ## Word family
 
-Root entry: [[terr]], suffix entry: [[y]].
+Root entry: [[terr]], suffix entry: [[ory]].

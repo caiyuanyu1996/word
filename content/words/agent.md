@@ -10,7 +10,7 @@ description: A person or thing that acts on something.
 
 ## Parts
 
-[[act]] (do, variant ag) + -ent (person/thing) → **person who does**.
+[[act]] (do, variant ag) + [[ent]] (person/thing) → **person who does**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ description: A person or thing that acts on something.
 
 ## Word family
 
-Root entry: [[act]].
+Root entry: [[act]], suffix entry: [[ent]].

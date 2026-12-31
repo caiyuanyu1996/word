@@ -201,6 +201,17 @@ One page per word, and a page is created only when real content — a video, an 
 - [[symphony]] — sounds arranged together
 - [[anthropology]] — study of people and cultures
 - [[philanthropic]] — giving to the good of others
+- [[surface]] — the outside top layer
+- [[automatic]] — working by itself
+- [[autobiography]] — a life story written by oneself
+- [[monologue]] — a long speech by one person
+- [[uniform]] — one standard form or outfit
+- [[unite]] — join into one group
+- [[foresee]] — see ahead; anticipate
+- [[forecast]] — predict a future trend
+- [[patient]] — able to wait calmly; one receiving care
+- [[worker]] — a person who does a job
+- [[activate]] — turn on; put into working order
 
 ## What a word page contains
 

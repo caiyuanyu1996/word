@@ -10,7 +10,7 @@ description: A visual image on a screen or page.
 
 ## Parts
 
-[[pict]] (paint) + -ure (result) → **something painted**.
+[[pict]] (paint) + [[ure]] (result) → **something painted**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ description: A visual image on a screen or page.
 
 ## Word family
 
-Root entry: [[pict]].
+Root entry: [[pict]], suffix entry: [[ure]].

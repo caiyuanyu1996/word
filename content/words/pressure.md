@@ -10,7 +10,7 @@ description: Force over an area; the strain of a task.
 
 ## Parts
 
-[[press]] (push) + -ure (result) → **the act of pressing**.
+[[press]] (push) + [[ure]] (result) → **the act of pressing**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ description: Force over an area; the strain of a task.
 
 ## Word family
 
-Root entry: [[press]].
+Root entry: [[press]], suffix entry: [[ure]].

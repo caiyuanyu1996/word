@@ -10,7 +10,7 @@ description: Make time together; arrange events to happen at the same time.
 
 ## Parts
 
-syn- (together) + [[chron]] (time) + -ize (make) → **make time together**.
+[[syn]] (together) + [[chron]] (time) + [[ize]] (make) → **make time together**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ syn- (together) + [[chron]] (time) + -ize (make) → **make time together**.
 
 ## Word family
 
-Same root: chronic, chronology. Root entry: [[chron]].
+Same root: chronic, chronology. Prefix entry: [[syn]], root entry: [[chron]], suffix entry: [[ize]].

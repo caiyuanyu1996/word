@@ -10,7 +10,7 @@ description: Bring into being; produce.
 
 ## Parts
 
-[[gen]] (birth) + -ate (make) → **bring into being**.
+[[gen]] (birth) + [[ate]] (make) → **bring into being**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ description: Bring into being; produce.
 
 ## Word family
 
-Root entry: [[gen]].
+Root entry: [[gen]], suffix entry: [[ate]].

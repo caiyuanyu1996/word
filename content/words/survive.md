@@ -10,7 +10,7 @@ description: Continue after a danger or loss.
 
 ## Parts
 
-sur (over) + [[viv]] (live) → **live over**.
+[[sur]] (over) + [[viv]] (live) → **live over**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ sur (over) + [[viv]] (live) → **live over**.
 
 ## Word family
 
-Root entry: [[viv]].
+Prefix entry: [[sur]], root entry: [[viv]].

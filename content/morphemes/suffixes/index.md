@@ -24,6 +24,10 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[ary]] | collection, place, person | [[dictionary]], library, secretary |
 | [[y]] | field of study / quality | [[biology]], [[geology]], happy, difficulty |
 | [[graphy]] | field of writing, drawing, recording | [[geography]], biography, photography |
+| [[ure]] | result, act, state | [[picture]], [[pressure]], posture |
+| [[ent]] / -ant | person/thing that does | [[agent]], [[patient]], assistant |
+| [[er]] / [[or]] | person/thing that does | [[worker]], teacher, container |
+| [[ory]] | place / relating to | [[territory]], directory, factory |
 
 ## Adjective suffixes
 
@@ -42,6 +46,7 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 - [[ize]] — make or become: [[synchronize]], [[realize]], stabilise
 - [[ify]] — make: [[clarify]], [[simplify]], intensify
 - [[en]] — make: [[tighten]], [[deepen]], strengthen
+- [[ate]] — make/cause: [[generate]], [[activate]], separate
 - [[ly]] — manner: [[carefully]] (but note *friendly* is an adjective)
 
 ## Suffixes move the stress
