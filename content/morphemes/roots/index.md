@@ -89,6 +89,8 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[fus]] — *fundere*, pour, melt
 - [[gen]] — *genus*, birth, kind
 - [[geo]] — *ge*, earth, land
+- [[gloss]] — tongue; language
+- [[gon]] — angle
 - [[grad]] — *gradi, gradus*, to step, walk
 - [[graph]] — *graphein*, to write, draw
 - [[greg]] — *grex*, flock, group
@@ -105,6 +107,7 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[lev]] — *levis*, light, raise
 - [[liber]] — *liber*, free
 - [[libr]] — *liber*, book
+- [[lic]] — to be allowed
 - [[line]] — *linea*, linen thread, line
 - [[lingu]] — *lingua*, tongue, language
 - [[liter]] — *littera*, letter, written character
@@ -123,8 +126,10 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[mend]] — *mendare*, entrust; repair
 - [[mens]] — *metiri*, measure
 - [[ment]] — *mens, mentis*, mind
+- [[merc]] — goods; to trade
 - [[metr]] — to measure
 - [[migr]] — *migrare*, move, migrate
+- [[milit]] — soldier; to fight
 - [[min]] — *minuere*, lessen, small
 - [[mir]] — *mirari*, wonder at
 - [[mit]] — *mittere*, to send
@@ -139,6 +144,7 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[nat]] — *nasci*, be born
 - [[nav]] — *navis*, ship
 - [[nect]] — to bind, to tie
+- [[neur]] — nerve
 - [[norm]] — *norma*, rule, standard
 - [[nov]] — *novus*, new
 - [[numer]] — *numerus*, number
@@ -146,6 +152,7 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[opt]] — *optare*, choose, wish
 - [[or]] — *orare*, speak, pray
 - [[ord]] — *ordo*, row, order
+- [[orn]] — to adorn, to equip
 - [[pac]] — *pax*, peace
 - [[par]] — *par*, equal
 - [[path]] — *pathos*, feeling, suffering
@@ -167,18 +174,26 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[prim]] — *primus*, first
 - [[prob]] — *probare*, test, prove
 - [[psych]] — *psyche*, mind, soul
+- [[pub]] — the people; public
 - [[punct]] — *pungere*, prick, point
+- [[pur]] — pure, clean
 - [[put]] — to think, to reckon
 - [[radic]] — root
 - [[rect]] — *regere*, straight, guide
 - [[reg]] — *regere*, rule, guide
+- [[rod]] — to gnaw
+- [[rog]] — to ask
 - [[rot]] — wheel; to turn
 - [[rupt]] — *rumpere*, break
+- [[sacr]] — holy, sacred
+- [[sat]] — enough; full
 - [[sci]] — *scire*, to know
 - [[scop]] — *skopein*, to look, watch
 - [[scrib]] — *scribere*, to write
 - [[sect]] — *secare*, cut
+- [[secur]] — safe, free from care
 - [[sed]] — *sedere*, sit
+- [[sen]] — old; an elder
 - [[sens]] — *sentire*, to feel
 - [[sequ]] — *sequi*, follow
 - [[serv]] — *servire / servare*, serve, keep
@@ -212,6 +227,7 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[vac]] — to be empty
 - [[vad]] — to go
 - [[val]] — to be strong; to be worth
+- [[veh]] — to carry, to convey
 - [[ven]] — *venire*, to come
 - [[ver]] — true
 - [[verb]] — word

@@ -366,6 +366,23 @@ One page per word, and a page is created only when real content — a video, an 
 - [[toxic]] — [[tox]] (poison) + [[ic]] (relating to) → poisonous.
 - [[invest]] — [[in]] (in) + [[vest]] (to clothe) → to clothe, then to commit resources.
 
+- [[neural]] — [[neur]] (nerve) + [[al]] (relating to) → of the nerves.
+- [[purify]] — [[pur]] (pure) + [[ify]] (to make) → make pure.
+- [[vehicle]] — [[veh]] (to carry) + -icle (noun ending) → a thing that carries.
+- [[security]] — [[secur]] (safe, free from care) + [[ity]] (state) → the state of being safe.
+- [[satisfy]] — [[sat]] (enough) + [[ify|-fy]] (to make) → make enough.
+- [[merchant]] — [[merc]] (to trade) + [[ant]] (one who) → one who trades.
+- [[publish]] — [[pub]] (the people, public) + [[ish]] (verb ending) → make known to the people.
+- [[glossary]] — [[gloss]] (tongue, language) + [[ary]] (collection) → a list of words.
+- [[adorn]] — [[ad]] (to) + [[orn]] (to adorn, decorate) → decorate.
+- [[corrode]] — [[com|cor-]] (intensive) + [[rod]] (to gnaw) → gnaw away.
+- [[interrogate]] — [[inter]] (between) + [[rog]] (to ask) + [[ate]] (verb ending) → question closely.
+- [[sacred]] — [[sacr]] (holy) + -ed (adjective ending) → made holy.
+- [[senior]] — [[sen]] (old) + -ior (comparative ending) → older
+- [[military]] — [[milit]] (soldier) + [[ary]] (relating to) → of soldiers.
+- [[polygon]] — [[poly]] (many) + [[gon]] (angle) → many angles.
+- [[illicit]] — [[in|il-]] (not) + [[lic]] (allowed) → not allowed.
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page
