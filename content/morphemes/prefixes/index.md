@@ -16,7 +16,7 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 |---|---|---|
 | [[un]] | not | unfair, unable, unlikely |
 | [[in]] | into / not | incorrect, impossible, illegal, irregular |
-| non- | not, without | non-refundable, nonsense |
+| [[non]] | not, without | [[nonprofit]], non-refundable, nonsense |
 | [[dis]] | opposite, apart | disagree, disconnect |
 | [[mis]] | wrongly | misunderstand, mislabel |
 | [[anti]] | against | anti-fog, antibiotic |
@@ -28,7 +28,7 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | Prefix | Meaning | Examples |
 |---|---|---|
 | [[sub]] | under | [[subscribe]], [[subtract]], submarine, submerge |
-| super- | above, beyond | superstructure, supervise |
+| [[super]] | above, beyond | [[supervise]], superstructure, surface |
 | [[trans]] | across | [[transport]], [[transmit]], translate |
 | [[inter]] | between | interact, international |
 | intra- | within | intranet, intramuscular |
@@ -48,6 +48,8 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[bio]] | life (Greek) | [[biology]], biography, biodegradable |
 | [[multi]] | many | [[multiply]], multiple, multimedia |
 | [[counter]] | against, in return | [[counterattack]], counteroffer, countermeasure |
+| [[extra]] | outside, beyond | [[extraordinary]], extraterrestrial |
+| [[bene]] | well, good | [[benefit]], benevolent |
 
 ## Degree
 

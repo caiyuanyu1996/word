@@ -35,6 +35,16 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[geo]] — *ge*, earth, land
 - [[ply]] — *plicare*, to fold
 - [[attack]] — assault or aggressive action
+- [[vid]] — *videre*, to see
+- [[man]] — *manus*, hand
+- [[ject]] — *jacere*, to throw
+- [[struct]] — *struere*, to build
+- [[mob]] — *movere*, to move
+- [[fer]] — *ferre*, to carry, bring
+- [[form]] — *forma*, shape
+- [[cred]] — *credere*, to believe, trust
+- [[fac]] — *facere*, to make, do
+- [[capit]] — *caput*, head
 
 ## How families form
 

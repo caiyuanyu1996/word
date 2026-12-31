@@ -14,8 +14,8 @@ aliases:
 
 ## Core sense
 
-- doable: [[portable]] (can be carried), drinkable, readable
-- worthy of: admirable, respectable
+- doable: [[portable]] (can be carried), [[visible]] (can be seen), drinkable, readable
+- worthy of: [[credible]] (can be believed), admirable, respectable
 - prone to: changeable, breakable
 
 ## Why two spellings
@@ -27,5 +27,7 @@ aliases:
 | Word | Parts | What it means |
 |---|---|---|
 | [[portable]] | port (carry) + -able (can be) → can be carried | **Adjective.** Designed to be easily moved or carried by hand; also of software that runs in different environments without reinstalling. |
+| [[visible]] | vis (see) + -ible (can be) → can be seen | **Adjective.** Able to be seen; obvious to the eye. |
+| [[credible]] | cred (believe) + -ible (can be) → can be believed | **Adjective.** Believable; worthy of trust. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

@@ -128,6 +128,44 @@ One page per word, and a page is created only when real content — a video, an 
 - [[happiness]] — state of being happy
 - [[natural]] — relating to nature
 - [[coastal]] — relating to the coast
+- [[vision]] — ability to see; a future picture
+- [[visible]] — able to be seen
+- [[visit]] — go to see a place or person
+- [[evidence]] — facts that show the truth
+- [[manual]] — done by hand; an instruction booklet
+- [[manage]] — handle and be in charge of
+- [[manufacture]] — make goods on a scale
+- [[reject]] — throw back; refuse to accept
+- [[inject]] — throw into; push a fluid in
+- [[structure]] — arrangement of parts; a built thing
+- [[construct]] — build together
+- [[destroy]] — pull apart and ruin
+- [[move]] — change position; shift
+- [[motion]] — the act of moving
+- [[promote]] — move forward; push a product
+- [[offer]] — bring toward; present for acceptance
+- [[transfer]] — carry across
+- [[refer]] — bring back; point to a source
+- [[reform]] — shape again; improve the structure
+- [[formula]] — a fixed rule or recipe
+- [[believe]] — hold as true
+- [[credit]] — trust; money added to an account
+- [[fact]] — a thing known to be true
+- [[efficient]] — working without waste
+- [[capital]] — government city; money; uppercase
+- [[chapter]] — a section of a book
+- [[captain]] — head person; team leader
+- [[nonprofit]] — not run for private gain
+- [[supervise]] — watch over a task or team
+- [[extraordinary]] — beyond the ordinary
+- [[benefit]] — an advantage; do good to
+- [[clarify]] — make clear
+- [[simplify]] — make simple
+- [[realize]] — make real; become aware
+- [[tighten]] — make firm or fixed
+- [[deepen]] — make or become deeper
+- [[carefully]] — in a careful way
+- [[credible]] — can be believed
 
 ## What a word page contains
 

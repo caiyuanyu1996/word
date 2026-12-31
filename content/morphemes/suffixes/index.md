@@ -29,7 +29,7 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 
 | Suffix | Meaning | Examples |
 |---|---|---|
-| [[able]] | can be done | [[portable]], visible |
+| [[able]] | can be done | [[portable]], [[visible]], [[credible]] |
 | [[al]] | relating to | [[vertical]], coastal, natural |
 | [[ic]] | relating to / of | [[graphic]], [[logic]], basic, organic |
 | [[ful]] | full of | useful, powerful |
@@ -39,10 +39,10 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 
 ## Verb and adverb suffixes
 
-- **-ize / -ise** — make or become: *stabilise, modernise*
-- **-ify** — make: *clarify, intensify*
-- **-en** — make: *tighten, deepen*
-- **-ly** — manner: *carefully* (but note *friendly* is an adjective)
+- [[ize]] — make or become: [[synchronize]], [[realize]], stabilise
+- [[ify]] — make: [[clarify]], [[simplify]], intensify
+- [[en]] — make: [[tighten]], [[deepen]], strengthen
+- [[ly]] — manner: [[carefully]] (but note *friendly* is an adjective)
 
 ## Suffixes move the stress
 
