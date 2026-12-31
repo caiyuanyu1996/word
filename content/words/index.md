@@ -212,6 +212,17 @@ One page per word, and a page is created only when real content — a video, an 
 - [[patient]] — able to wait calmly; one receiving care
 - [[worker]] — a person who does a job
 - [[activate]] — turn on; put into working order
+- [[memory]] — what is stored in the mind
+- [[remember]] — bring back to the mind
+- [[memorial]] — a thing kept to honor a person or event
+- [[extend]] — make longer or wider
+- [[attend]] — be present; pay attention to
+- [[intend]] — plan or mean to do something
+- [[omnivore]] — eater of both plant and animal food
+- [[friendship]] — relationship between friends
+- [[membership]] — status of belonging to a group
+- [[freedom]] — state of being free
+- [[kingdom]] — a realm or domain
 
 ## What a word page contains
 

@@ -28,6 +28,8 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[ent]] / -ant | person/thing that does | [[agent]], [[patient]], assistant |
 | [[er]] / [[or]] | person/thing that does | [[worker]], teacher, container |
 | [[ory]] | place / relating to | [[territory]], directory, factory |
+| [[ship]] | state, role, skill | [[friendship]], [[membership]], leadership |
+| [[dom]] | state, realm | [[freedom]], [[kingdom]], wisdom |
 
 ## Adjective suffixes
 

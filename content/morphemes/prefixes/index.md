@@ -48,6 +48,7 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[bio]] | life (Greek) | [[biology]], biography, biodegradable |
 | [[multi]] | many | [[multiply]], multiple, multimedia |
 | [[mono]] | one, single | [[monologue]], monopoly, monochrome |
+| [[omni]] | all, every | [[omnivore]], omnipotent, omniscient |
 | [[counter]] | against, in return | [[counterattack]], counteroffer, countermeasure |
 | [[extra]] | outside, beyond | [[extraordinary]], extraterrestrial |
 | [[bene]] | well, good | [[benefit]], benevolent |
