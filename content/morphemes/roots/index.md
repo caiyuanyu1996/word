@@ -123,6 +123,7 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[mend]] — *mendare*, entrust; repair
 - [[mens]] — *metiri*, measure
 - [[ment]] — *mens, mentis*, mind
+- [[metr]] — to measure
 - [[migr]] — *migrare*, move, migrate
 - [[min]] — *minuere*, lessen, small
 - [[mir]] — *mirari*, wonder at
@@ -133,9 +134,11 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[morph]] — *morphe*, form, shape
 - [[mort]] — *mors, mortis*, death
 - [[mov]] — *movere*, move
+- [[mun]] — gift, duty, service
 - [[mut]] — *mutare*, change
 - [[nat]] — *nasci*, be born
 - [[nav]] — *navis*, ship
+- [[nect]] — to bind, to tie
 - [[norm]] — *norma*, rule, standard
 - [[nov]] — *novus*, new
 - [[numer]] — *numerus*, number
@@ -165,9 +168,11 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[prob]] — *probare*, test, prove
 - [[psych]] — *psyche*, mind, soul
 - [[punct]] — *pungere*, prick, point
+- [[put]] — to think, to reckon
 - [[radic]] — root
 - [[rect]] — *regere*, straight, guide
 - [[reg]] — *regere*, rule, guide
+- [[rot]] — wheel; to turn
 - [[rupt]] — *rumpere*, break
 - [[sci]] — *scire*, to know
 - [[scop]] — *skopein*, to look, watch
@@ -181,11 +186,16 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[simil]] — like, similar
 - [[soci]] — *socius*, companion
 - [[sol]] — *solus*, alone
+- [[solv]] — to loosen, to release
 - [[spect]] — *spectare*, to look
+- [[sper]] — to hope
 - [[spir]] — *spirare*, to breathe
 - [[spond]] — to promise
 - [[stat]] — to stand
+- [[string]] — to bind tight
 - [[struct]] — *struere*, to build
+- [[summ]] — highest; total
+- [[techn]] — art, craft, skill
 - [[tempor]] — time
 - [[ten]] — to hold
 - [[tend]] — *tendere*, to stretch, reach toward
@@ -195,17 +205,23 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[text]] — to weave
 - [[therm]] — *therme*, heat
 - [[tort]] — to twist
+- [[tox]] — poison
 - [[tract]] — *trahere*, to pull
 - [[trib]] — to give, to assign
+- [[turb]] — to agitate, to confuse
 - [[vac]] — to be empty
 - [[vad]] — to go
 - [[val]] — to be strong; to be worth
 - [[ven]] — *venire*, to come
 - [[ver]] — true
+- [[verb]] — word
 - [[vert]] — *vertere*, to turn
+- [[vest]] — to clothe; garment
+- [[vict]] — to conquer
 - [[vid]] — *videre*, to see
 - [[viv]] — *vivere*, to live
 - [[voc]] — to call; voice
+- [[volunt]] — will, wish
 - [[volv]] — to roll
 - [[vor]] — *vorare*, to eat, devour
 

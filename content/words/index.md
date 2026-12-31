@@ -349,6 +349,23 @@ One page per word, and a page is created only when real content — a video, an 
 - [[radical]] — [[radic]] (root) + [[al]] (relating to) → going to the root.
 - [[simulate]] — [[simil]] (like) + [[ate]] (verb ending) → make like (spelled simul-).
 
+- [[resolve]] — [[re]] (back, intensive) + [[solv]] (to loosen) → loosen apart
+- [[metric]] — [[metr]] (to measure) + [[ic]] (relating to) → a measure.
+- [[technical]] — [[techn]] (craft, skill) + [[ic]] + [[al]] → relating to craft or technique.
+- [[verbal]] — [[verb]] (word) + [[al]] (relating to) → of words.
+- [[voluntary]] — [[volunt]] (will, wish) + [[ary]] (relating to) → of one's own will.
+- [[compute]] — [[com]] (together) + [[put]] (to reckon) → reckon together.
+- [[desperate]] — [[de]] (away, without) + [[sper]] (to hope) + [[ate]] → without hope.
+- [[disturb]] — [[dis]] (apart) + [[turb]] (to agitate) → stir into disorder.
+- [[restrict]] — [[re]] (back) + [[string]] (to bind tight, spelled strict) → bind back.
+- [[summary]] — [[summ]] (total) + [[ary]] (relating to) → a summing-up.
+- [[communicate]] — [[com]] (together) + [[mun]] (to serve, share) + [[ic]] + [[ate]] → make common, share.
+- [[connect]] — [[com]] (together) + [[nect]] (to bind) → bind together.
+- [[rotate]] — [[rot]] (wheel, to turn) + [[ate]] (verb ending) → turn like a wheel.
+- [[convince]] — [[com]] (intensive) + [[vict]] (to conquer, spelled vinc) → conquer in argument.
+- [[toxic]] — [[tox]] (poison) + [[ic]] (relating to) → poisonous.
+- [[invest]] — [[in]] (in) + [[vest]] (to clothe) → to clothe, then to commit resources.
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page
