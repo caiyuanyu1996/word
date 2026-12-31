@@ -54,6 +54,8 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[metry]] | art of measuring | geometry, symmetry, telemetry |
 | [[ster]] | person engaged in an activity | youngster, gangster, trickster |
 | [[ways]] | direction, manner | sideways, lengthways, crossways |
+| [[ian]] | person of a field or place | musician, librarian, civilian |
+| [[meter]] | measuring instrument | thermometer, barometer, speedometer |
 
 ## Adjective suffixes
 
@@ -72,6 +74,8 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[fold]] | times, multiplied by | twofold, manifold, tenfold |
 | [[ile]] | liable to, tending to | fragile, mobile, agile |
 | [[esque]] | in the style of, resembling | picturesque, grotesque, statuesque |
+| [[ish]] | somewhat, like, nationality | selfish, childish, reddish |
+| [[most]] | furthest, extreme | foremost, outermost, innermost |
 
 ## Verb and adverb suffixes
 

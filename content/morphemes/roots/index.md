@@ -136,6 +136,24 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[her]] — *haerere*, stick, cling
 - [[labor]] — *labor*, work, toil
 - [[lav]] — *lavare*, wash
+- [[mend]] — *mendare*, entrust; repair
+- [[mens]] — *metiri*, measure
+- [[ment]] — *mens, mentis*, mind
+- [[mir]] — *mirari*, wonder at
+- [[mod]] — *modus*, measure, manner
+- [[mon]] — *monere*, warn, remind
+- [[mut]] — *mutare*, change
+- [[norm]] — *norma*, rule, standard
+- [[numer]] — *numerus*, number
+- [[oper]] — *opus*, work
+- [[or]] — *orare*, speak, pray
+- [[ord]] — *ordo*, row, order
+- [[pac]] — *pax*, peace
+- [[par]] — *par*, equal
+- [[path]] — *pathos*, feeling, suffering
+- [[patr]] — *pater*, father
+- [[ped]] — *pes*, foot
+- [[pel]] — *pellere*, drive, push
 
 ## How families form
 
