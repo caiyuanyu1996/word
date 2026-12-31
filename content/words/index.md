@@ -330,6 +330,25 @@ One page per word, and a page is created only when real content — a video, an 
 - [[object]] — thrown before you; a thing or aim
 - [[retrospect]] — a look back at the past
 
+- [[stable]] — [[stat]] (to stand) + [[able]] (able to be) → able to stand firm.
+- [[tenant]] — [[ten]] (to hold) + [[ant]] (one who) → one who holds the property.
+- [[temporary]] — [[tempor]] (time) + [[ary]] (relating to) → for a time only.
+- [[terminal]] — [[termin]] (boundary, limit) + [[al]] (relating to) → at the boundary or end.
+- [[testify]] — [[test]] (witness) + [[ify]] (to make) → act as a witness.
+- [[context]] — [[com]] (together) + [[text]] (to weave) → woven together.
+- [[advocate]] — [[ad]] (to) + [[voc]] (to call) + [[ate]] (verb ending) → call support to something.
+- [[revolution]] — [[re]] (around) + [[volv]] (to roll) + [[ion]] (noun) → a rolling around (spelled volu-).
+- [[verify]] — [[ver]] (true) + [[ify]] (to make) → make or show to be true.
+- [[vacant]] — [[vac]] (to be empty) + [[ant]] (being) → being empty.
+- [[evaluate]] — [[ex]] (out) + [[val]] (to be worth) + [[ate]] (verb ending) → draw out the worth.
+- [[invade]] — [[in]] (into) + [[vad]] (to go) → go into by force.
+- [[distort]] — [[dis]] (apart) + [[tort]] (to twist) → twist out of shape.
+- [[contribute]] — [[com]] (together) + [[trib]] (to give) + -ute (verb ending) → give together.
+- [[respond]] — [[re]] (back) + [[spond]] (to promise) → pledge back, answer.
+- [[complicate]] — [[com]] (together) + [[plic]] (to fold) + [[ate]] (verb ending) → fold together.
+- [[radical]] — [[radic]] (root) + [[al]] (relating to) → going to the root.
+- [[simulate]] — [[simil]] (like) + [[ate]] (verb ending) → make like (spelled simul-).
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page

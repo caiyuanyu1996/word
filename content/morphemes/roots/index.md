@@ -12,140 +12,135 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 
 ## Roots in this vault
 
-- [[port]] — *portare*, to carry
-- [[dict]] — *dicere*, to say
-- [[vert]] — *vertere*, to turn
-- [[pos]] — *ponere*, to put, place
-- [[scrib]] — *scribere*, to write
-- [[spect]] — *spectare*, to look
-- [[mit]] — *mittere*, to send
-- [[duct]] — *ducere*, to lead
-- [[tract]] — *trahere*, to pull
-- [[graph]] — *graphein*, to write, draw
-- [[log]] — *logos*, word, reason, study
-- [[audi]] — *audire*, to hear
-- [[aud]] — *audere*, to dare
-- [[brev]] — *brevis*, short
-- [[cap]] — *capere*, to take, seize, hold
-- [[chron]] — *chronos*, time
-- [[corp]] — *corpus*, body
-- [[dent]] — *dens*, tooth
-- [[fin]] — *finis*, end, boundary
-- [[morph]] — *morphe*, form, shape
-- [[geo]] — *ge*, earth, land
-- [[ply]] — *plicare*, to fold
-- [[attack]] — assault or aggressive action
-- [[vid]] — *videre*, to see
-- [[man]] — *manus*, hand
-- [[ject]] — *jacere*, to throw
-- [[struct]] — *struere*, to build
-- [[mob]] — *movere*, to move
-- [[fer]] — *ferre*, to carry, bring
-- [[form]] — *forma*, shape
-- [[cred]] — *credere*, to believe, trust
-- [[fac]] — *facere*, to make, do
-- [[capit]] — *caput*, head
 - [[act]] — *agere*, to do, drive
-- [[gen]] — *genus*, birth, kind
-- [[loc]] — *locus*, place
-- [[pict]] — *pingere*, to paint
-- [[press]] — *premere*, to press
-- [[sens]] — *sentire*, to feel
-- [[spir]] — *spirare*, to breathe
-- [[terr]] — *terra*, earth, land
-- [[ven]] — *venire*, to come
-- [[viv]] — *vivere*, to live
-- [[phon]] — *phōnē*, sound
-- [[anthrop]] — *anthrōpos*, human being
-- [[memor]] — *memor*, mindful, remembering
-- [[tend]] — *tendere*, to stretch, reach toward
-- [[vor]] — *vorare*, to eat, devour
-- [[scop]] — *skopein*, to look, watch
-- [[pot]] — *posse*, to be able, have power
-- [[carn]] — *carnis*, flesh, meat
-- [[sci]] — *scire*, to know
-- [[therm]] — *therme*, heat
-- [[aqu]] — *aqua*, water
-- [[astr]] — *astron*, star
-- [[fid]] — *fidere*, to trust, believe
-- [[ced]] — *cedere*, to go, yield
-- [[cord]] — *cor, cordis*, heart
-- [[cur]] — *currere*, to run
-- [[doc]] — *docere*, to teach
-- [[dur]] — *durus*, hard, lasting
-- [[equ]] — *aequus*, equal, even
-- [[fort]] — *fortis*, strong
-- [[flu]] — *fluere*, to flow
-- [[grad]] — *gradi, gradus*, to step, walk
-- [[jud]] — *judicare*, to judge
-- [[lev]] — *levis*, light, raise
-- [[medi]] — *medius*, middle
-- [[mort]] — *mors, mortis*, death
-- [[nov]] — *novus*, new
 - [[alt]] — *altus*, high
+- [[amor]] — *amor, amare*, love
 - [[anim]] — *animus*, life, mind
 - [[ann]] — *annus*, year
-- [[capt]] — *capere*, take, seize
-- [[cent]] — *centum*, hundred
-- [[civ]] — *civis*, citizen
-- [[clar]] — *clarus*, clear, bright
-- [[clud]] — *claudere*, shut, close
-- [[dem]] — *demos*, the people
-- [[dign]] — *dignus*, worthy
-- [[flect]] — *flectere*, bend, turn
-- [[frag]] — *frangere*, break
-- [[hydr]] — *hydor*, water
-- [[leg]] — *lex, legis*, law
-- [[liber]] — *liber*, free
-- [[liter]] — *littera*, letter, written character
-- [[loqu]] — *loqui*, speak
-- [[luc]] — *lux, lucis*, light
-- [[amor]] — *amor, amare*, love
+- [[anthrop]] — *anthrōpos*, human being
+- [[aqu]] — *aqua*, water
 - [[arch]] — *archos*, first, chief, ruler
+- [[astr]] — *astron*, star
+- [[attack]] — assault or aggressive action
+- [[aud]] — *audere*, to dare
+- [[audi]] — *audire*, to hear
+- [[brev]] — *brevis*, short
+- [[calc]] — *calx*, limestone, pebble
+- [[cap]] — *capere*, to take, seize, hold
+- [[capit]] — *caput*, head
+- [[capt]] — *capere*, take, seize
+- [[carn]] — *carnis*, flesh, meat
+- [[caus]] — *causa*, cause, reason
+- [[cav]] — *cavus*, hollow
+- [[ced]] — *cedere*, to go, yield
+- [[celer]] — *celer*, swift
+- [[cent]] — *centum*, hundred
+- [[centr]] — *kentron*, centre
+- [[cert]] — *certus*, fixed, sure
+- [[chron]] — *chronos*, time
 - [[cid]] — *caedere*, cut, kill
+- [[civ]] — *civis*, citizen
+- [[claim]] — *clamare*, cry out
+- [[clar]] — *clarus*, clear, bright
+- [[clin]] — *clinare*, bend, lean
+- [[clud]] — *claudere*, shut, close
 - [[cogn]] — *cognoscere*, know
+- [[cord]] — *cor, cordis*, heart
+- [[corp]] — *corpus*, body
 - [[cosm]] — *kosmos*, order, world
+- [[creat]] — *creare*, make, bring forth
+- [[cred]] — *credere*, to believe, trust
+- [[crim]] — *crimen*, charge, crime
+- [[crit]] — *krinein*, judge, decide
+- [[cub]] — *cubare*, lie down
+- [[culp]] — *culpa*, fault, blame
+- [[cult]] — *colere*, till, worship
+- [[cur]] — *currere*, to run
 - [[curv]] — *curvare*, bend, curve
+- [[dem]] — *demos*, the people
+- [[dent]] — *dens*, tooth
 - [[derm]] — *derma*, skin
+- [[dict]] — *dicere*, to say
+- [[dign]] — *dignus*, worthy
+- [[doc]] — *docere*, to teach
 - [[dom]] — *domus* house, *dominus* master
 - [[don]] — *donare*, give
 - [[dorm]] — *dormire*, sleep
-- [[err]] — *errare*, wander, mistake
-- [[fus]] — *fundere*, pour, melt
-- [[greg]] — *grex*, flock, group
-- [[habit]] — *habere*, have, hold, dwell
-- [[hum]] — *humus*, earth, ground
-- [[lat]] — *latus*, carried, borne
-- [[magn]] — *magnus*, great, large
-- [[nat]] — *nasci*, be born
-- [[calc]] — *calx*, limestone, pebble
-- [[cav]] — *cavus*, hollow
-- [[celer]] — *celer*, swift
-- [[centr]] — *kentron*, centre
-- [[cert]] — *certus*, fixed, sure
-- [[claim]] — *clamare*, cry out
-- [[clin]] — *clinare*, bend, lean
-- [[creat]] — *creare*, make, bring forth
-- [[crit]] — *krinein*, judge, decide
-- [[culp]] — *culpa*, fault, blame
-- [[cult]] — *colere*, till, worship
+- [[dub]] — *dubius*, doubtful
+- [[duct]] — *ducere*, to lead
+- [[dur]] — *durus*, hard, lasting
 - [[dyn]] — *dynamis*, power
+- [[equ]] — *aequus*, equal, even
+- [[err]] — *errare*, wander, mistake
+- [[fac]] — *facere*, to make, do
+- [[fall]] — *fallere*, deceive, err
+- [[fer]] — *ferre*, to carry, bring
+- [[ferv]] — *fervere*, boil, glow
+- [[fid]] — *fidere*, to trust, believe
+- [[fin]] — *finis*, end, boundary
 - [[firm]] — *firmus*, strong, fixed
+- [[flect]] — *flectere*, bend, turn
 - [[flict]] — *fligere*, strike
 - [[flor]] — *flos*, flower
+- [[flu]] — *fluere*, to flow
+- [[form]] — *forma*, shape
+- [[fort]] — *fortis*, strong
+- [[frag]] — *frangere*, break
+- [[fus]] — *fundere*, pour, melt
+- [[gen]] — *genus*, birth, kind
+- [[geo]] — *ge*, earth, land
+- [[grad]] — *gradi, gradus*, to step, walk
+- [[graph]] — *graphein*, to write, draw
+- [[greg]] — *grex*, flock, group
+- [[habit]] — *habere*, have, hold, dwell
 - [[her]] — *haerere*, stick, cling
+- [[hum]] — *humus*, earth, ground
+- [[hydr]] — *hydor*, water
+- [[ject]] — *jacere*, to throw
+- [[jud]] — *judicare*, to judge
 - [[labor]] — *labor*, work, toil
+- [[lat]] — *latus*, carried, borne
 - [[lav]] — *lavare*, wash
+- [[leg]] — *lex, legis*, law
+- [[lev]] — *levis*, light, raise
+- [[liber]] — *liber*, free
+- [[libr]] — *liber*, book
+- [[line]] — *linea*, linen thread, line
+- [[lingu]] — *lingua*, tongue, language
+- [[liter]] — *littera*, letter, written character
+- [[loc]] — *locus*, place
+- [[log]] — *logos*, word, reason, study
+- [[loqu]] — *loqui*, speak
+- [[luc]] — *lux, lucis*, light
+- [[lud]] — *ludere*, play, deceive
+- [[magn]] — *magnus*, great, large
+- [[man]] — *manus*, hand
+- [[mand]] — *mandare*, entrust, order
+- [[mar]] — *mare*, sea
+- [[matr]] — *mater*, mother
+- [[medi]] — *medius*, middle
+- [[memor]] — *memor*, mindful, remembering
 - [[mend]] — *mendare*, entrust; repair
 - [[mens]] — *metiri*, measure
 - [[ment]] — *mens, mentis*, mind
+- [[migr]] — *migrare*, move, migrate
+- [[min]] — *minuere*, lessen, small
 - [[mir]] — *mirari*, wonder at
+- [[mit]] — *mittere*, to send
+- [[mob]] — *movere*, to move
 - [[mod]] — *modus*, measure, manner
 - [[mon]] — *monere*, warn, remind
+- [[morph]] — *morphe*, form, shape
+- [[mort]] — *mors, mortis*, death
+- [[mov]] — *movere*, move
 - [[mut]] — *mutare*, change
+- [[nat]] — *nasci*, be born
+- [[nav]] — *navis*, ship
 - [[norm]] — *norma*, rule, standard
+- [[nov]] — *novus*, new
 - [[numer]] — *numerus*, number
 - [[oper]] — *opus*, work
+- [[opt]] — *optare*, choose, wish
 - [[or]] — *orare*, speak, pray
 - [[ord]] — *ordo*, row, order
 - [[pac]] — *pax*, peace
@@ -154,42 +149,65 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[patr]] — *pater*, father
 - [[ped]] — *pes*, foot
 - [[pel]] — *pellere*, drive, push
-- [[caus]] — *causa*, cause, reason
-- [[crim]] — *crimen*, charge, crime
-- [[cub]] — *cubare*, lie down
-- [[dub]] — *dubius*, doubtful
-- [[fall]] — *fallere*, deceive, err
-- [[ferv]] — *fervere*, boil, glow
-- [[libr]] — *liber*, book
-- [[line]] — *linea*, linen thread, line
-- [[lingu]] — *lingua*, tongue, language
-- [[lud]] — *ludere*, play, deceive
-- [[mand]] — *mandare*, entrust, order
-- [[mar]] — *mare*, sea
-- [[matr]] — *mater*, mother
-- [[migr]] — *migrare*, move, migrate
-- [[min]] — *minuere*, lessen, small
-- [[mov]] — *movere*, move
-- [[nav]] — *navis*, ship
-- [[opt]] — *optare*, choose, wish
 - [[pend]] — *pendere*, hang, weigh, pay
 - [[phil]] — *philos*, loving
+- [[phon]] — *phōnē*, sound
+- [[pict]] — *pingere*, to paint
+- [[plic]] — to fold
+- [[ply]] — *plicare*, to fold
 - [[popul]] — *populus*, the people
+- [[port]] — *portare*, to carry
+- [[pos]] — *ponere*, to put, place
+- [[pot]] — *posse*, to be able, have power
 - [[prehend]] — *prehendere*, seize, grasp
+- [[press]] — *premere*, to press
 - [[prim]] — *primus*, first
 - [[prob]] — *probare*, test, prove
 - [[psych]] — *psyche*, mind, soul
 - [[punct]] — *pungere*, prick, point
+- [[radic]] — root
 - [[rect]] — *regere*, straight, guide
 - [[reg]] — *regere*, rule, guide
 - [[rupt]] — *rumpere*, break
+- [[sci]] — *scire*, to know
+- [[scop]] — *skopein*, to look, watch
+- [[scrib]] — *scribere*, to write
 - [[sect]] — *secare*, cut
 - [[sed]] — *sedere*, sit
+- [[sens]] — *sentire*, to feel
+- [[sequ]] — *sequi*, follow
 - [[serv]] — *servire / servare*, serve, keep
 - [[sign]] — *signum*, mark
-- [[sol]] — *solus*, alone
+- [[simil]] — like, similar
 - [[soci]] — *socius*, companion
-- [[sequ]] — *sequi*, follow
+- [[sol]] — *solus*, alone
+- [[spect]] — *spectare*, to look
+- [[spir]] — *spirare*, to breathe
+- [[spond]] — to promise
+- [[stat]] — to stand
+- [[struct]] — *struere*, to build
+- [[tempor]] — time
+- [[ten]] — to hold
+- [[tend]] — *tendere*, to stretch, reach toward
+- [[termin]] — boundary, limit
+- [[terr]] — *terra*, earth, land
+- [[test]] — to bear witness
+- [[text]] — to weave
+- [[therm]] — *therme*, heat
+- [[tort]] — to twist
+- [[tract]] — *trahere*, to pull
+- [[trib]] — to give, to assign
+- [[vac]] — to be empty
+- [[vad]] — to go
+- [[val]] — to be strong; to be worth
+- [[ven]] — *venire*, to come
+- [[ver]] — true
+- [[vert]] — *vertere*, to turn
+- [[vid]] — *videre*, to see
+- [[viv]] — *vivere*, to live
+- [[voc]] — to call; voice
+- [[volv]] — to roll
+- [[vor]] — *vorare*, to eat, devour
 
 ## How families form
 
