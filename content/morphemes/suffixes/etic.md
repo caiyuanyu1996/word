@@ -30,3 +30,7 @@ The stem names the quality or field; *-etic* marks the adjective. In *energetic*
 | cosmetic | cosm (order) + -etic (relating to) → of beauty order | **Adjective / Noun.** Improving appearance; a beauty product. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ic]] — closely related in meaning.

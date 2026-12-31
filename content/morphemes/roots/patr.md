@@ -31,3 +31,7 @@ Rows with links have their own word page. The rest are plain-text examples until
 ## The same root in other languages
 
 *pater* (Latin), *padre* (Spanish father), *père* (French father) — all carry the image of the father.
+
+## See also
+
+- [[matr]] — same root or a close variant.

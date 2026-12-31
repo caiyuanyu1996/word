@@ -29,3 +29,8 @@ The stem names the thing resisted or opposed; the prefix names the opposite dire
 | [[antibiotic]] | anti- (against) + bio (life) + -ic (relating to) → acting against harmful organisms | **Noun.** A medicine that acts against bacteria. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[pro]] — opposite / contrasting sense.
+- [[contra]] — closely related in meaning.

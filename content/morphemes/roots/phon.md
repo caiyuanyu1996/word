@@ -29,3 +29,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *phōnē* (Greek), *phone* (English) — all carry the image of sound, behind words like *telephone*, *microphone*.
+
+## See also
+
+- [[aud]] — closely related in meaning.

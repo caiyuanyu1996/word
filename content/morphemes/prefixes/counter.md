@@ -28,3 +28,7 @@ Read the prefix as an opposing direction; the base word still names the main act
 | [[counterattack]] | counter- (against) + [[attack]] (action) → attack against an attack | **Noun / Verb.** An attack made in response to another attack. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[contra]] — closely related in meaning.

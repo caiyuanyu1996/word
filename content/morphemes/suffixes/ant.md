@@ -31,3 +31,7 @@ The stem carries the action; *-ant* labels the doer or the quality. In *assistan
 | tolerant | toler (bear) + -ant (doing) → bearing with | **Adjective.** Willing to accept different views or behaviour. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ent]] — closely related in meaning.

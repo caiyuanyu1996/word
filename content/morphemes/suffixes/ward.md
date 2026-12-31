@@ -30,3 +30,7 @@ The stem names the point; *-ward* marks the direction toward it. In *forward*, *
 | upward | up + -ward (toward) → toward a higher place | **Adverb / Adjective.** Toward a higher position or level. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ways]] — closely related in meaning.

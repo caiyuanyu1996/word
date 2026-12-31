@@ -29,3 +29,7 @@ The stem names the subject; *-ics* marks the study of it. *Physics* is the study
 | politics | polit (city) + -ics (study) → study of government | **Noun.** The activities and policies of government and power. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[logy]] — closely related in meaning.

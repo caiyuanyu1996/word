@@ -25,3 +25,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## Reading practice
 
 *The buyer's **credit** rests on reviews that make the claim **credible**, so they **believe** the listing.*
+
+## See also
+
+- [[fid]] — closely related in meaning.

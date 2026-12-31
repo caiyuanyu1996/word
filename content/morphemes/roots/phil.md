@@ -17,7 +17,7 @@ aliases:
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
 | philosophy | phil (love) + soph (wisdom) + -y → love of wisdom | the love of knowledge | the study of knowledge and existence |
-| philanthropic | phil (love) + anthrop (human) + -ic → loving humans | charitable to people | giving to help others; charitable |
+| [[philanthropic]] | phil (love) + anthrop (human) + -ic → loving humans | charitable to people | giving to help others; charitable |
 | philharmonic | phil (love) + harmon (harmony) + -ic → loving harmony | music-loving | (of an orchestra) devoted to music |
 | bibliophile | bibli (book) + phil (love) → book lover | a lover of books | a person who collects or loves books |
 

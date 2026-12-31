@@ -32,3 +32,7 @@ To **confuse** is to pour things together; a **refund** pours money back; a **fu
 ## The same root in other languages
 
 *fundere* (Latin), *fundir* (Spanish melt), *fondre* (French melt) — all carry the image of pouring.
+
+## See also
+
+- [[flu]] — closely related in meaning.

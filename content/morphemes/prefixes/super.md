@@ -28,3 +28,8 @@ Pair *super-* with the stem: in [[supervise]], *vis* means *see*, so the word is
 | [[supervise]] | super- (over) + vis (see) → see over | **Verb.** Watch over a task or team; be in charge of checking it. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[sub]] — opposite / contrasting sense.
+- [[hyper]] — closely related in meaning.

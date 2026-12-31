@@ -31,3 +31,7 @@ To **create** is to make something new; a **creature** is what was made; recreat
 ## The same root in other languages
 
 *creare* (Latin), *crear* (Spanish create), *créer* (French create) — all carry the image of making.
+
+## See also
+
+- [[fac]] — closely related in meaning.

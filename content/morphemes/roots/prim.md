@@ -31,3 +31,7 @@ The **primary** reason comes **first**; a primitive tool belongs to the earliest
 ## The same root in other languages
 
 *primus* (Latin), *primero* (Spanish first), *premier* (French first) — all carry the image of first.
+
+## See also
+
+- [[proto]] — closely related in meaning.

@@ -31,3 +31,7 @@ The stem supplies the quality; *-ful* says the thing contains or shows it.
 | [[helpful]] | help (aid) + -ful (capable of) → capable of helping | **Adjective.** Giving useful aid, advice, or information. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[less]] — opposite / contrasting sense.

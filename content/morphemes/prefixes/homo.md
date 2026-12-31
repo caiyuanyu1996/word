@@ -29,3 +29,7 @@ Pair *homo-* with the stem: *homophone* = *homo* (same) + *phon* (sound) → wor
 | homonym | homo- (same) + nym (name) → same name | **Noun.** A word spelled or sounded like another but different in meaning. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[hetero]] — opposite / contrasting sense.

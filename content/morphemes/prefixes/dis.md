@@ -33,3 +33,7 @@ The stem tells you what is being opposed, split, or moved away: *connect* → ap
 | [[disconnect]] | dis- (apart) + connect (bind together) → break apart | **Verb.** To separate or break the connection between things. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[se]] — closely related in meaning.

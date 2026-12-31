@@ -30,3 +30,7 @@ The **minimum** is the least; to **diminish** is to make smaller; a minute amoun
 ## The same root in other languages
 
 *minor* (Latin), *menor* (Spanish smaller), *mineur* (French minor) — all carry the image of smallness.
+
+## See also
+
+- [[micro]] — closely related in meaning.

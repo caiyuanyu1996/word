@@ -16,7 +16,7 @@ aliases:
 
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
-| translate | trans- (across) + lat (carry) + -e → carry across | turn into another language | render text from one language to another |
+| [[translate]] | trans- (across) + lat (carry) + -e → carry across | turn into another language | render text from one language to another |
 | relation | re- (back) + lat (carry) + -ion → carry back | connection between | a link or family connection |
 | legislate | leg (law) + lat (carry) + -e → carry law | make laws | pass laws |
 | dilate | di- (apart) + lat (carry) → carry apart | widen | open wider; expand |
@@ -30,3 +30,7 @@ To **translate** is to carry meaning **across** languages; to **dilate** is to c
 ## The same root in other languages
 
 *latus* (Latin), *llevar* (Spanish carry), *porter* (French carry) — all carry the image of bearing.
+
+## See also
+
+- [[port]] — closely related in meaning.

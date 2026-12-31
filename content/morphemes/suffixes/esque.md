@@ -29,3 +29,7 @@ A name or noun stem + *-esque* means "in the manner of". *Picturesque* looks lik
 | statuesque | statue + -esque (like) → like a statue | **Adjective.** Tall, dignified, and still like a statue. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ish]] — closely related in meaning.

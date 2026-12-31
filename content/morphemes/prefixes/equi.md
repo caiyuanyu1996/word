@@ -29,3 +29,8 @@ Pair *equi-* with the stem: *equilateral* = *equi* (equal) + *later* (side) + *-
 | equivocal | equi- (equal) + voc (voice) + -al → equal two voices | **Adjective.** Open to two readings; ambiguous. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[iso]] — closely related in meaning.
+- [[par]] — closely related in meaning.

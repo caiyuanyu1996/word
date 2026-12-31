@@ -31,3 +31,7 @@ aliases:
 | [[credible]] | cred (believe) + -ible (can be) → can be believed | **Adjective.** Believable; worthy of trust. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ile]] — closely related in meaning.

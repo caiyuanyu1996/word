@@ -31,3 +31,8 @@ An **oral** answer is **spoken**; an **orator** speaks in public; an oracle spea
 ## The same root in other languages
 
 *orare* (Latin), *orar* (Spanish pray), *oraison* (French prayer) — all carry the image of speaking.
+
+## See also
+
+- [[er]] — closely related in meaning.
+- [[loqu]] — closely related in meaning.

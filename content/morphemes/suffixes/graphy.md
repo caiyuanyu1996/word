@@ -24,3 +24,7 @@ aliases:
 | [[geography]] | geo- (earth) + graph (write) + -graphy (description/field) → description of the earth | **Noun.** The study of places, regions, and landscapes; here *-graphy* names the descriptive field. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[logy]] — closely related in meaning.

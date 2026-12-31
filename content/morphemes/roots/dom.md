@@ -30,3 +30,7 @@ Rows with links have their own word page. The rest are plain-text examples until
 ## The same root in other languages
 
 *domus* (Latin), *domicilio* (Spanish home), *domicile* (French) — all carry the image of the house.
+
+## See also
+
+- [[hood]] — closely related in meaning.

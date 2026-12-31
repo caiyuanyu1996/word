@@ -29,3 +29,7 @@ Pair *circum-* with the stem: *circumscribe* = *circum* (around) + *scrib* (writ
 | circuit | circum- (around) + it (go) → a going around | **Noun.** A closed route or loop; an electrical path. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[peri]] — closely related in meaning.

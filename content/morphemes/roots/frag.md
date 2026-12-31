@@ -32,3 +32,7 @@ A **fracture** breaks something; a **fragment** is the piece broken off; **fragi
 ## The same root in other languages
 
 *frangere* (Latin), *frágil* (Spanish fragile), *fragile* (French) — all carry the image of breaking.
+
+## See also
+
+- [[rupt]] — closely related in meaning.

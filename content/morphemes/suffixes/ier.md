@@ -29,3 +29,7 @@ The stem names the thing or trade; *-ier* marks the person. A *cashier* handles 
 | brigadier | brigade + -ier (person) → brigade officer | **Noun.** An officer in command of a brigade. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[eer]] — closely related in meaning.

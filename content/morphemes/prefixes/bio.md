@@ -28,3 +28,7 @@ In [[biology]], *logy* means *study*, so the word is the study of life.
 | [[biography]] | bio- (life) + graphy (writing) → writing about a life | **Noun.** A written account of a person's life. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[viv]] — Greek/Latin counterpart with the same core sense.

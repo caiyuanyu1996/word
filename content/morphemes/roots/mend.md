@@ -30,3 +30,7 @@ To **recommend** is to entrust something again; to **amend** is to mend and put 
 ## The same root in other languages
 
 *mendare* (Latin), *mandar* (Spanish order), *commander* (French entrust) — all carry the image of entrusting.
+
+## See also
+
+- [[mand]] — same root or a close variant.

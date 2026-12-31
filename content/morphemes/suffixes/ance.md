@@ -30,3 +30,7 @@ Verb or adjective stem + *-ance* turns it into a noun. In *appear* → *appearan
 | acceptance | accept + -ance (action) → act of accepting | **Noun.** The act of agreeing to take something. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ence]] — closely related in meaning.

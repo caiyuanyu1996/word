@@ -30,3 +30,7 @@ Adjective + *-ish* means "a little like": *reddish* = somewhat red. With a place
 | reddish | red + -ish (somewhat) → somewhat red | **Adjective.** Somewhat red in colour. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[esque]] — closely related in meaning.

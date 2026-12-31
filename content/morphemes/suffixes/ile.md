@@ -29,3 +29,7 @@ The stem supplies the base; *-ile* marks the tendency or fitness. In *fragile*, 
 | agile | ag (do/move) + -ile (fit) → able to move | **Adjective.** Able to move quickly and lightly; nimble. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[able]] — closely related in meaning.

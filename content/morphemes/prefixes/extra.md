@@ -27,3 +27,7 @@ Pair *extra-* with the stem: in [[extraordinary]], *ordinary* is the usual, so t
 | [[extraordinary]] | extra- (beyond) + ordinary (usual) → beyond the usual | **Adjective.** Very unusual or remarkable; outside the normal range. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[intro]] — opposite / contrasting sense.

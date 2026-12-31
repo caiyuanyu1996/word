@@ -30,3 +30,8 @@ Pair *pre-* with the root's action: in [[predict]], *dict* means *say*, so the w
 | [[preview]] | pre- (before) + view (look) → look before | **Noun / Verb.** An early view of something before release; to view in advance. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[post]] — opposite / contrasting sense.
+- [[fore]] — closely related in meaning.

@@ -16,8 +16,8 @@ aliases:
 
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
-| clarify | clar (clear) + -ify (make) → make clear | make understandable | make a statement or idea clear |
-| clarity | clar (clear) + -ity (quality) → clearness | the quality of being clear | clearness of thought, sound, or image |
+| [[clarify]] | clar (clear) + -ify (make) → make clear | make understandable | make a statement or idea clear |
+| [[clarity]] | clar (clear) + -ity (quality) → clearness | the quality of being clear | clearness of thought, sound, or image |
 | declare | de- (forth) + clar (clear) → make clear forth | state openly | say formally or firmly; announce |
 | clear | clar (clear) → bright and open | easy to see through | transparent; free from doubt or obstruction |
 

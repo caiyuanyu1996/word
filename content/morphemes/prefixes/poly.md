@@ -29,3 +29,8 @@ Pair *poly-* with the stem: *polygon* = *poly* (many) + *gon* (angle) → a shap
 | polyester | poly- (many) + ester (compound) → many esters | **Noun.** A common synthetic fabric. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[mono]] — opposite / contrasting sense.
+- [[multi]] — closely related in meaning.

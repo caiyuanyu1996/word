@@ -27,3 +27,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *therme* (Greek), *thermos* (Latin), *thermo-* (modern compounds) — all carry the image of heat, behind words like *thermal*, *thermometer*.
+
+## See also
+
+- [[ferv]] — Greek/Latin counterpart with the same core sense.

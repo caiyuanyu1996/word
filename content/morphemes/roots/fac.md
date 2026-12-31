@@ -27,3 +27,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## Reading practice
 
 *The **fact** is that the workshop can **manufacture** parts with an **efficient** line.*
+
+## See also
+
+- [[creat]] — closely related in meaning.

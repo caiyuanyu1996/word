@@ -29,3 +29,7 @@ Adjective stem *-ic* + *-ity* merges into *-icity*. In *electric* → *electrici
 | elasticity | elastic + -ity (state) → springy state | **Noun.** The ability to bounce back into shape. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ity]] — closely related in meaning.

@@ -30,3 +30,8 @@ Pair *mal-* with the stem: *malfunction* = *mal* (bad) + *function* (work) → "
 | malnutrition | mal- (bad) + nutrition (feeding) → bad feeding | **Noun.** Poor nourishment from insufficient or wrong food. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[bene]] — opposite / contrasting sense.
+- [[dys]] — closely related in meaning.

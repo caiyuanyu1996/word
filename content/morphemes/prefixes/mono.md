@@ -29,3 +29,8 @@ Pair *mono-* with the stem: in [[monologue]], *log* means *speech/word*, so the 
 | [[monologue]] | mono- (one) + log (speech) → single speech | **Noun.** A long speech by one person; a solo scene in a play. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[poly]] — opposite / contrasting sense.
+- [[multi]] — opposite / contrasting sense.

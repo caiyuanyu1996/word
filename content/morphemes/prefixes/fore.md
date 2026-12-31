@@ -29,3 +29,7 @@ Pair *fore-* with the stem: in [[foresee]], *vid* means *see*, so the word is "s
 | [[forecast]] | fore- (before) + cast (throw) → throw ahead | **Verb / Noun.** Predict a future trend or number; a prediction. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[pre]] — closely related in meaning.

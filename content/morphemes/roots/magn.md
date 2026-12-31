@@ -32,3 +32,7 @@ Rows with links have their own word page. The rest are plain-text examples until
 ## The same root in other languages
 
 *magnus* (Latin), *magnitud* (Spanish size), *grand* (French great) — all carry the image of largeness.
+
+## See also
+
+- [[macro]] — closely related in meaning.

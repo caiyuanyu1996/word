@@ -29,3 +29,9 @@ Pair *contra-* with the root's action: in [[contradict]], *dict* means *speak*, 
 | [[contradict]] | contra- (against) + dict (speak) → speak against | **Verb.** Assert the opposite of a statement, or be in conflict with it. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[pro]] — opposite / contrasting sense.
+- [[anti]] — closely related in meaning.
+- [[counter]] — closely related in meaning.

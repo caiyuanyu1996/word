@@ -30,3 +30,7 @@ Rows with links have their own word page. The rest are plain-text examples until
 ## The same root in other languages
 
 *par* (Latin), *par* (Spanish equal), *pair* (French pair) — all carry the image of equality.
+
+## See also
+
+- [[equi]] — closely related in meaning.

@@ -29,3 +29,7 @@ Pair *proto-* with the stem: *prototype* = *proto* (first) + *type* → the firs
 | protoplasm | proto- (first) + plasm (form) → first formed matter | **Noun.** The living substance inside a cell. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[prim]] — closely related in meaning.

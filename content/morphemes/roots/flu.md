@@ -31,3 +31,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *fluere* (Latin), *fluir* (Spanish), *couler* (French flow) — all carry the image of flowing, behind words like *fluid*, *influence*.
+
+## See also
+
+- [[fus]] — closely related in meaning.

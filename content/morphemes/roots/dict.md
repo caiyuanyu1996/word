@@ -32,3 +32,7 @@ One image — saying — shifted to saying-before and saying-against. Nothing to
 ## The same root in other languages
 
 *dicere* (Italian), *dire* (French), *decir* (Spanish) — all keep the "say" image behind words like *dictator* and *diction*.
+
+## See also
+
+- [[loqu]] — closely related in meaning.

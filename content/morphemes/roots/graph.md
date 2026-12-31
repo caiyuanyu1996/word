@@ -28,3 +28,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 *She took a [[photograph]], sent a [[telegram]] about the exhibit, and added a [[graphic]] to the report.*
 
 One root — write/draw — with light, from far, and as a visual.
+
+## See also
+
+- [[scrib]] — closely related in meaning.

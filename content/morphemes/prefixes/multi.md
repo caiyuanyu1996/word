@@ -29,3 +29,8 @@ The prefix tells the number; the root still carries the main action or image.
 | [[multiple]] | multi- (many) + -ple (fold) → many folds | **Adjective.** Having more than one; many in number. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[mono]] — opposite / contrasting sense.
+- [[poly]] — closely related in meaning.

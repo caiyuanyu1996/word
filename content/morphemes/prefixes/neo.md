@@ -29,3 +29,7 @@ Pair *neo-* with the stem: *neologism* = *neo* (new) + *log* (word) + *-ism* →
 | neonatal | neo- (new) + nat (born) + -al → newly born | **Adjective.** Relating to a newborn baby. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[nov]] — closely related in meaning.

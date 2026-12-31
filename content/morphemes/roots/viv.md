@@ -30,3 +30,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *vivere* (Latin), *vivre* (French), *vivir* (Spanish) — all carry the image of living, behind words like *vivid*, *survive*.
+
+## See also
+
+- [[bio]] — Greek/Latin counterpart with the same core sense.

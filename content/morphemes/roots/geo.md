@@ -28,3 +28,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *ge-* appears in words like *geography* and *geology* across English, French, Spanish, and Italian.
+
+## See also
+
+- [[terr]] — Greek/Latin counterpart with the same core sense.

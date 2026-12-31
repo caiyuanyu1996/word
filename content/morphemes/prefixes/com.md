@@ -35,3 +35,7 @@ aliases:
 | [[conscience]] | con- (fully) + sci (know) + -ence (state) → inner knowing | **Noun.** The inner sense of whether one's own action is right or wrong. *con-* is *com-* before *sci*. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[se]] — opposite / contrasting sense.

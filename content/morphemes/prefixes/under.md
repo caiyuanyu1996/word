@@ -30,3 +30,8 @@ Pair *under-* with the stem: *underline* = *under* (below) + line → a line dra
 | underestimate | under- (not enough) + estimate → rate too low | **Verb.** Guess a value or size too low. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[over]] — opposite / contrasting sense.
+- [[infra]] — closely related in meaning.

@@ -31,3 +31,8 @@ An **eloquent** speaker speaks **well**; a **loquacious** one speaks a lot.
 ## The same root in other languages
 
 *loqui* (Latin), *hablar* (Spanish speak), *parler* (French speak) — all carry the image of speech.
+
+## See also
+
+- [[dict]] — closely related in meaning.
+- [[or]] — closely related in meaning.

@@ -31,3 +31,7 @@ The adjective stem supplies the quality; *-cy* makes it a noun. In *privacy*, *p
 | adequacy | adequ (enough) + -cy (state) → being enough | **Noun.** The quality of being sufficient or good enough. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ence]] — closely related in meaning.

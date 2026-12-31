@@ -30,3 +30,8 @@ Pair *micro-* with the stem: *microscope* = *micro* (small) + *scop* (look) + *-
 | microwave | micro- (small) + wave (wave) → short wave | **Noun.** A short electromagnetic wave; a microwave oven. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[macro]] — opposite / contrasting sense.
+- [[min]] — closely related in meaning.

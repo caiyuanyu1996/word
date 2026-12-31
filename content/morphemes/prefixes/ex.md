@@ -31,3 +31,7 @@ Pair *ex-* with the root's action: in [[export]], the root *port* means *carry*,
 | [[expose]] | ex- (out) + pos (put) → put out | **Verb.** Reveal something secret or hidden, or leave something uncovered and unprotected. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[in]] — opposite / contrasting sense.

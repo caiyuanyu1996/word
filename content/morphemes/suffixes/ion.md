@@ -34,3 +34,7 @@ aliases:
 | [[decision]] | decis- (decide) + -ion → act of deciding | **Noun.** A choice reached after consideration. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ment]] — closely related in meaning.

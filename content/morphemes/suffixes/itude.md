@@ -30,3 +30,7 @@ The adjective stem supplies the quality; *-itude* turns it into a noun. In *magn
 | magnitude | magn (great) + -itude (state) → greatness | **Noun.** Great size, scale, or importance. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ity]] — closely related in meaning.

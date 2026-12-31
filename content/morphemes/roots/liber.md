@@ -30,3 +30,7 @@ Rows with links have their own word page. The rest are plain-text examples until
 ## The same root in other languages
 
 *liber* (Latin), *libre* (Spanish free), *libre* (French free) — all carry the image of freedom.
+
+## See also
+
+- [[libr]] — easily confused — these are different words.

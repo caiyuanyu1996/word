@@ -31,3 +31,7 @@ An **amiable** person is easy to like; an **amateur** does something out of love
 ## The same root in other languages
 
 *amor* (Latin), *amor* (Spanish love), *amour* (French love) — all carry the image of love.
+
+## See also
+
+- [[phil]] — Greek/Latin counterpart with the same core sense.

@@ -30,3 +30,8 @@ Pair *hypo-* with the stem: *hypodermic* = *hypo* (under) + *derm* (skin) + *-ic
 | hypothermia | hypo- (below) + therm (heat) + -ia → below heat | **Noun.** Dangerous loss of body heat. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[hyper]] — opposite / contrasting sense.
+- [[sub]] — closely related in meaning.

@@ -17,7 +17,7 @@ aliases:
 
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
-| library | libr (book) + -ary (place) → place for books | a book collection | a place where books are kept and borrowed |
+| [[library]] | libr (book) + -ary (place) → place for books | a book collection | a place where books are kept and borrowed |
 | librarian | library + -ian (person) → book keeper | one in charge of books | a person who works in a library |
 | libel | libr (little book) → a small written attack | a false written statement | a published false statement harming reputation |
 | libretto | libr (book) + -etto (little) → little book | the words of an opera | the text of a musical work |
@@ -31,3 +31,7 @@ A **library** houses **books**; a **libretto** is the little book of words in an
 ## The same root in other languages
 
 *liber* (Latin, book), *libro* (Spanish book), *livre* (French book) — all carry the image of the written volume.
+
+## See also
+
+- [[liber]] — easily confused — these are different words.

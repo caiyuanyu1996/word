@@ -29,3 +29,8 @@ Pair *bene-* with the stem: in [[benefit]], *fac* means *do/make*, so the word i
 | [[benefit]] | bene- (well) + fit (do) → do well for | **Noun / Verb.** An advantage or gain; to do good to someone. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[mal]] — opposite / contrasting sense.
+- [[dys]] — opposite / contrasting sense.

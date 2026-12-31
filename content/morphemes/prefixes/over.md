@@ -30,3 +30,8 @@ Pair *over-* with the stem: *overestimate* = *over* (too much) + estimate → es
 | overestimate | over- (too much) + estimate → rate too high | **Verb.** Guess a value or size too high. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[under]] — opposite / contrasting sense.
+- [[supra]] — closely related in meaning.

@@ -31,3 +31,7 @@ The verb stem supplies the action; *-atory* marks the place or the related quali
 | dormitory | dorm (sleep) + -itory (place) → place for sleeping | **Noun.** A shared sleeping room or building. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ory]] — closely related in meaning.

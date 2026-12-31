@@ -32,3 +32,7 @@ In [[dictionary]], *dict* means *say/word*, so the suffix points to a collection
 | [[diary]] | di (day) + -ary (place/collection) → daily record | **Noun.** A book or record kept day by day. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ory]] — closely related in meaning.

@@ -27,3 +27,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## Reading practice
 
 *To **promote** the model, the parts **move** in a smooth **motion** along the rail.*
+
+## See also
+
+- [[mov]] — same root or a close variant.

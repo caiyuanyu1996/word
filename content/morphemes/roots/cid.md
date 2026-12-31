@@ -31,3 +31,7 @@ To **decide** is to cut off other options; a **precise** measurement is cut to t
 ## The same root in other languages
 
 *caedere* (Latin), *cortar* (Spanish cut), *ciser* (French cut) — all carry the image of cutting.
+
+## See also
+
+- [[sect]] — closely related in meaning.

@@ -29,3 +29,7 @@ Pair *omni-* with the stem: in [[omnivore]], *vor* means *eat*, so the word is "
 | [[omnivore]] | omni- (all) + vor (eat) → eater of all | **Noun.** An animal or person that eats both plant and animal food. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[pan]] — closely related in meaning.

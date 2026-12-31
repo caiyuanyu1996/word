@@ -30,3 +30,7 @@ A **hydrant** brings **water** out; to **dehydrate** is to take water away.
 ## The same root in other languages
 
 *hydor* (Greek), *hidro-* (Spanish), *hydro-* (French) — all carry the image of water.
+
+## See also
+
+- [[aqu]] — Greek/Latin counterpart with the same core sense.

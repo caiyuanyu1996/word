@@ -29,3 +29,7 @@ Pair *hemi-* with the stem: *hemisphere* = *hemi* (half) + *sphere* → half of 
 | hemiplegia | hemi- (half) + pleg (strike) + -ia → half-paralysis | **Noun.** Paralysis of one side of the body. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[semi]] — closely related in meaning.

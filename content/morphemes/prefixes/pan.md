@@ -29,3 +29,7 @@ Pair *pan-* with the stem: *pandemic* = *pan* (all) + *dem* (people) → among a
 | pantheon | pan- (all) + the (gods) → all gods' place | **Noun.** A temple or hall of all notable gods or heroes. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[omni]] — closely related in meaning.

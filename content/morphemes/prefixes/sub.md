@@ -33,3 +33,8 @@ Pair *sub-* with the root's action: in [[subscribe]], *scrib* means *write*, so 
 | [[subtract]] | sub- (away) + tract (pull) → pull away | **Verb.** Take one number or amount away from another. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[super]] — opposite / contrasting sense.
+- [[hypo]] — closely related in meaning.

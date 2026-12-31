@@ -31,3 +31,7 @@ One root — dare — with no connection to sound.
 ## Common confusion
 
 *Audit* is inherited whole from Latin and keeps an older hearing sense, but this page keeps it separate from the active hear root [[audi]]. Do not merge **aud = dare** with **audi = hear**.
+
+## See also
+
+- [[phon]] — closely related in meaning.

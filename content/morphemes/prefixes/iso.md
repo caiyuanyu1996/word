@@ -29,3 +29,7 @@ Pair *iso-* with the stem: *isosceles* = *iso* (equal) + *sceles* (legs) → hav
 | isometric | iso- (equal) + metr (measure) + -ic → equal measure | **Adjective.** Having equal measurements or dimensions. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[equi]] — closely related in meaning.

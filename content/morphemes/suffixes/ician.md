@@ -29,3 +29,7 @@ The stem names the field; *-ician* marks the expert. In *musician*, *music* + *-
 | physician | physic (medicine) + -ician (person) → medical expert | **Noun.** A medical doctor, especially one who treats with medicine rather than surgery. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ian]] — closely related in meaning.

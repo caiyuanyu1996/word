@@ -29,3 +29,7 @@ The stem names what is measured; *-metry* marks the measuring system. *Geometry*
 | telemetry | tele (far) + -metry (measure) → far measuring | **Noun.** The automatic sending of measurements from a distance. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[meter]] — closely related in meaning.

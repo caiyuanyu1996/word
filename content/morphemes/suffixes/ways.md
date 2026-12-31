@@ -29,3 +29,8 @@ The stem names the reference; *-ways* marks direction or aspect. *Sideways* = to
 | crossways | cross + -ways (direction) → across | **Adverb.** In a crossing or diagonal direction. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ward]] — closely related in meaning.
+- [[wise]] — closely related in meaning.

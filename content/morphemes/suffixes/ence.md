@@ -32,3 +32,8 @@ The verb or adjective stem supplies the action or quality; the suffix turns it i
 | [[conscience]] | con- (fully) + sci (know) + -ence → inner knowing | **Noun.** The inner sense of whether one's own action is right or wrong. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ance]] — closely related in meaning.
+- [[cy]] — closely related in meaning.

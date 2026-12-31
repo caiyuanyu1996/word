@@ -32,3 +32,7 @@ One root — write — across writing-down, signing-under, and a written text.
 ## The same root in other languages
 
 *scribere* feeds English *scrive* (archaic), French *écrire*, and Spanish *escribir*; *script* shows up in *postscript* and *transcript*.
+
+## See also
+
+- [[graph]] — closely related in meaning.

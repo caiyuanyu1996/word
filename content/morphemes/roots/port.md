@@ -38,3 +38,7 @@ Four words, one root, four directions: can-be-carried, in, across, from-below. N
 ## The same root in other languages
 
 *porto* (Italian), *porter* (French), *puerto* (Spanish, "port/harbour") — a harbour is literally "the place where things are carried". This is why *airport* and *seaport* share the root: a port is where carrying happens.
+
+## See also
+
+- [[lat]] — closely related in meaning.

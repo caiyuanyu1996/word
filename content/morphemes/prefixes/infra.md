@@ -29,3 +29,8 @@ Pair *infra-* with the stem: *infrastructure* = *infra* (below) + *struct* (buil
 | infrasonic | infra- (below) + son (sound) + -ic → below sound | **Adjective.** Below the range of human hearing. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[supra]] — opposite / contrasting sense.
+- [[under]] — closely related in meaning.

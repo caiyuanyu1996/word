@@ -30,3 +30,7 @@ Turn the stem verb into a doer: *act* → the agent; *suffer* → the patient. T
 | [[patient]] | pat (suffer) + -ent (person) → one who suffers | **Noun / Adjective.** A person receiving care; able to wait without complaint. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ant]] — closely related in meaning.

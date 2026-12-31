@@ -18,7 +18,7 @@ aliases:
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
 | native | nat (born) + -ive → born in a place | born there | a person born in a place; local |
-| natural | nat (born) + -ural → as born | from nature | existing in nature; not artificial |
+| [[natural]] | nat (born) + -ural → as born | from nature | existing in nature; not artificial |
 | nation | nat (born) + -ion → those born together | a people | a country and its people |
 | prenatal | pre- (before) + nat (born) + -al → before birth | before birth | relating to the period before birth |
 

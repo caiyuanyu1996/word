@@ -30,3 +30,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *novus* (Latin), *nuevo* (Spanish new), *nouveau* (French new) — all carry the image of the new, behind words like *novel*, *innovate*.
+
+## See also
+
+- [[neo]] — closely related in meaning.

@@ -29,3 +29,8 @@ Pair *dys-* with the stem: *dyslexia* = *dys* (bad) + *lex* (word) + *-ia* → p
 | dyspepsia | dys- (bad) + pep (digest) + -ia → bad digestion | **Noun.** Indigestion; uneasy stomach after eating. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[bene]] — opposite / contrasting sense.
+- [[mal]] — closely related in meaning.

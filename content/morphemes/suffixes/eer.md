@@ -29,3 +29,7 @@ The stem names the activity; *-eer* marks the person doing it. An *engineer* wor
 | pioneer | pion (foot) + -eer (person) → one who goes first | **Noun.** An early settler or innovator in a field. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ier]] — closely related in meaning.

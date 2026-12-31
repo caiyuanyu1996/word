@@ -30,3 +30,7 @@ Pair *post-* with the stem: *postpone* = *post* (after) + *pon* (put) + *-e* →
 | postwar | post- (after) + war → after the war | **Adjective.** Happening in the period after a war. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[pre]] — opposite / contrasting sense.

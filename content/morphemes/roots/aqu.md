@@ -27,3 +27,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *aqua* (Latin), *agua* (Spanish), *eau* (French) — all carry the image of water, behind words like *aquarium*, *aquatic*.
+
+## See also
+
+- [[hydr]] — Greek/Latin counterpart with the same core sense.

@@ -30,3 +30,7 @@ Turn the stem noun into its state or role: *friend* → the friendship between t
 | [[membership]] | member (one enrolled) + -ship (state) → state of being a member | **Noun.** The status of belonging to a group; the members as a whole. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[hood]] — closely related in meaning.

@@ -31,3 +31,7 @@ The stem names the field or place; *-ian* marks the person or the adjective. A *
 | civilian | civil + -ian (person) → citizen | **Noun.** A person not in the armed forces. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ician]] — closely related in meaning.

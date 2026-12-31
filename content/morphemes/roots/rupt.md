@@ -30,3 +30,7 @@ To **interrupt** breaks in; a volcano **erupts** by breaking out; something corr
 ## The same root in other languages
 
 *rumpere* (Latin), *romper* (Spanish break), *rompre* (French break) — all carry the image of breaking.
+
+## See also
+
+- [[frag]] — closely related in meaning.

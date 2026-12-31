@@ -30,3 +30,7 @@ In [[graphic]], the root *graph* means *draw/write*, so *-ic* marks the adjectiv
 | [[logic]] | log (reason) + -ic (of) → of reason | **Noun.** Sound reasoning; the rules that make an argument valid, or the underlying reasoning of a system. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[etic]] — closely related in meaning.

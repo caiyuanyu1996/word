@@ -30,3 +30,7 @@ Rows with links have their own word page. The rest are plain-text examples until
 ## The same root in other languages
 
 *demos* (Greek), *democracia* (Spanish), *démocratie* (French) — all carry the image of the people.
+
+## See also
+
+- [[popul]] — Greek/Latin counterpart with the same core sense.

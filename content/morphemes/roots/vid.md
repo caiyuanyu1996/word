@@ -32,3 +32,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *videri* (Latin), *voir* (French), *ver* (Spanish) — all carry the image of seeing, behind words like *vision*, *visible*, *visit*.
+
+## See also
+
+- [[spect]] — closely related in meaning.

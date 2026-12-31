@@ -30,3 +30,7 @@ Rows with links have their own word page. The rest are plain-text examples until
 ## The same root in other languages
 
 *mens* (Latin), *mente* (Spanish mind), *ment* (French mind) — all carry the image of the mind.
+
+## See also
+
+- [[ion]] — closely related in meaning.

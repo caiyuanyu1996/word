@@ -17,8 +17,8 @@ aliases:
 
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
-| move | mov (move) + -e → change place | change position | go from one place or state to another |
-| motion | mot (move) + -ion → movement | the act of moving | movement; a formal proposal |
+| [[move]] | mov (move) + -e → change place | change position | go from one place or state to another |
+| [[motion]] | mot (move) + -ion → movement | the act of moving | movement; a formal proposal |
 | remove | re- (back) + mov (move) + -e → move back | take away | take off or away; dismiss |
 | emotion | e- (out) + mot (move) + -ion → moved-out feeling | stirred feeling | a strong feeling such as joy or anger |
 

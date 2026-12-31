@@ -30,3 +30,7 @@ Pair *semi-* with the stem: *semicircle* = *semi* (half) + *circle* → half of 
 | semiannual | semi- (half) + ann (year) + -ual → half-year | **Adjective.** Happening twice a year; every six months. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[hemi]] — closely related in meaning.

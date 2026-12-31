@@ -29,3 +29,7 @@ Pair *peri-* with the stem: *perimeter* = *peri* (around) + *meter* (measure) �
 | periscope | peri- (around) + scop (look) → look around | **Noun.** A device for seeing around obstacles, as in a submarine. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[circum]] — closely related in meaning.

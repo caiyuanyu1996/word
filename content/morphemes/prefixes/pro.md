@@ -33,3 +33,8 @@ Pair *pro-* with the root's action: in [[produce]], *duc* means *lead*, so the w
 | [[protect]] | pro- (in front) + tect (cover) → cover in front | **Verb.** Keep safe from harm, damage, or loss. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[anti]] — opposite / contrasting sense.
+- [[contra]] — opposite / contrasting sense.

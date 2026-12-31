@@ -30,3 +30,8 @@ The stem supplies the role or age; *-hood* marks the state of being it. In *chil
 | brotherhood | brother + -hood (group) → bond of brothers | **Noun.** A fraternal bond; an association of men. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[dom]] — closely related in meaning.
+- [[ship]] — closely related in meaning.

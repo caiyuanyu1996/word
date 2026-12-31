@@ -29,3 +29,7 @@ The stem names the thing; *-ette* marks a small version. A *kitchenette* is a sm
 | novelette | novel + -ette (little) → short novel | **Noun.** A short light novel; a long short story. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ling]] — closely related in meaning.

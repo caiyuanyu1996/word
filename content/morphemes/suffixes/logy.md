@@ -26,7 +26,12 @@ The first part names the subject; *-logy* marks the study of it. In [[biology]],
 | Word | Parts | What it means |
 |---|---|---|
 | [[biology]] | [[bio]] (life) + -logy (study) → study of life | **Noun.** The science of living things. |
-| geology | [[geo]] (earth) + -logy (study) → study of the earth | **Noun.** The science of the earth's structure and history. |
+| [[geology]] | [[geo]] (earth) + -logy (study) → study of the earth | **Noun.** The science of the earth's structure and history. |
 | psychology | psych (mind) + -logy (study) → study of the mind | **Noun.** The science of mind and behaviour. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
+
+## See also
+
+- [[ics]] — closely related in meaning.
+- [[graphy]] — closely related in meaning.

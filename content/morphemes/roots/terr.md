@@ -29,3 +29,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *terra* (Latin), *terre* (French), *tierra* (Spanish) — all carry the image of land, behind words like *terrain*, *territory*.
+
+## See also
+
+- [[geo]] — Greek/Latin counterpart with the same core sense.

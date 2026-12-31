@@ -19,8 +19,8 @@ aliases:
 
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
-| capture | capt (seize) + -ure (act) → a seizing | catching hold | to take by force; the act of catching |
-| accept | ad- (to) + cept (take) → take to oneself | take willingly | agree to receive; say yes to |
+| [[capture]] | capt (seize) + -ure (act) → a seizing | catching hold | to take by force; the act of catching |
+| [[accept]] | ad- (to) + cept (take) → take to oneself | take willingly | agree to receive; say yes to |
 | concept | com- (together) + cept (grasp) → grasped together | a grasped idea | an abstract idea or plan |
 | receive | re- (back) + ceiv (take) → take back | get back | get given something; take in |
 

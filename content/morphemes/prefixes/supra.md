@@ -29,3 +29,8 @@ Pair *supra-* with the stem: *supranational* = *supra* (above) + national → ab
 | supramaximal | supra- (above) + maximal → above the maximum | **Adjective.** Greater than the largest ordinary amount. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[infra]] — opposite / contrasting sense.
+- [[over]] — closely related in meaning.

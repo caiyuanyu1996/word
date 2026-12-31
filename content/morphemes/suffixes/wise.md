@@ -29,3 +29,7 @@ The stem names the reference; *-wise* marks direction or aspect. *Clockwise* = i
 | lengthwise | length + -wise (direction) → along length | **Adjective / Adverb.** Along the long side. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ways]] — closely related in meaning.

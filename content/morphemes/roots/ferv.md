@@ -30,3 +30,7 @@ A **fervent** supporter glows with feeling; an **effervescent** drink bubbles as
 ## The same root in other languages
 
 *fervere* (Latin), *hervir* (Spanish boil), *bouillir* (French boil) — all carry the image of heat.
+
+## See also
+
+- [[therm]] — Greek/Latin counterpart with the same core sense.

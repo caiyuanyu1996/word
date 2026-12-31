@@ -29,3 +29,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 *The [[inspect]]or asked each [[spectator]] to [[respect]] the safety signs.*
 
 One image — looking — into, back at, and the person who watches.
+
+## See also
+
+- [[vid]] — closely related in meaning.

@@ -29,3 +29,8 @@ Pair *macro-* with the stem: *macroeconomics* = *macro* (large) + economics → 
 | macro lens | macro- (close/large) + lens → close-up lens | **Noun.** A camera lens for very close sharp detail. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[micro]] — opposite / contrasting sense.
+- [[magn]] — closely related in meaning.

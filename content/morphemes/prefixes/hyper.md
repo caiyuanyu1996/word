@@ -30,3 +30,8 @@ Pair *hyper-* with the stem: *hypertension* = *hyper* (over) + *tens* (stretch) 
 | hypertension | hyper- (over) + tens (stretch) + -ion → over-stretched | **Noun.** Abnormally high blood pressure. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[hypo]] — opposite / contrasting sense.
+- [[super]] — closely related in meaning.

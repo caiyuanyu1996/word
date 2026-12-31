@@ -30,3 +30,7 @@ Rows with links have their own word page. The rest are promoted to pages when a 
 ## The same root in other languages
 
 *fides* (Latin), *fe* (Italian faith), *foi* (French) — all carry the image of trust, behind words like *confidence*, *fidelity*.
+
+## See also
+
+- [[cred]] — closely related in meaning.

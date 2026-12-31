@@ -29,3 +29,8 @@ Pair *se-* with the stem: *separate* = *se* (apart) + *par* (arrange) → arrang
 | select | se- (apart) + lect (choose) → choose apart | **Verb.** Pick out as the best. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[com]] — opposite / contrasting sense.
+- [[dis]] — closely related in meaning.

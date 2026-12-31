@@ -29,3 +29,7 @@ The stem names the creature or thing; *-ling* marks the small or young one. A *d
 | fledgling | fledg (ready to fly) + -ling (young) → young bird | **Noun.** A young bird just learning to fly; a beginner. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[ette]] — closely related in meaning.

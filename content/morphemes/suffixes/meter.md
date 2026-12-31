@@ -30,3 +30,7 @@ The stem names what is measured; *-meter* marks the device. A *thermometer* meas
 | speedometer | speed + -meter (measure) → speed measurer | **Noun.** A device showing the speed of a vehicle. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[metry]] — closely related in meaning.

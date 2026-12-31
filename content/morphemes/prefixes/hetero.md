@@ -29,3 +29,7 @@ Pair *hetero-* with the stem: *heterogeneous* = *hetero* (different) + *gen* (ki
 | heterodox | hetero- (other) + dox (opinion) → other opinion | **Adjective.** Holding a view that differs from the standard. |
 
 Every row links to its own word page with the full breakdown. The plain-text examples become pages when needed.
+
+## See also
+
+- [[homo]] — opposite / contrasting sense.
