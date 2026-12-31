@@ -57,6 +57,14 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | [[auto]] | self, by itself | [[automatic]], [[autobiography]], autonomy |
 | [[uni]] | one | [[uniform]], [[unite]], unicorn |
 | [[fore]] | before, ahead | [[foresee]], [[forecast]], forehead |
+| [[ab]] | away, off, not | absent, abnormal, abstract |
+| [[circum]] | around | circumstance, circulate, circuit |
+| [[mal]] | bad, ill, wrong | malfunction, malicious, malnutrition |
+| [[micro]] | small (Greek) | microscope, microbe, microwave |
+| [[para]] | beside, beyond, against | parallel, paragraph, parasite |
+| [[post]] | after, behind | postpone, postscript, postwar |
+| [[semi]] | half | semicircle, semiconductor, semiannual |
+| [[tri]] | three | triangle, tricycle, triple |
 
 ## Degree
 

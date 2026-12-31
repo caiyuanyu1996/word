@@ -10,7 +10,7 @@ description: A state of trusting; firm belief or self-assurance.
 
 ## Parts
 
-con- (fully) + fid (trust) + [[ence]] (state) → **state of trust**.
+[[com]] (fully) + [[fid]] (trust) + [[ence]] (state) → **state of trust**.
 
 ## Meaning
 
@@ -26,4 +26,4 @@ con- (fully) + fid (trust) + [[ence]] (state) → **state of trust**.
 
 ## Word family
 
-Suffix entry: [[ence]].
+Prefix entry: [[com]], root entry: [[fid]], suffix entry: [[ence]].

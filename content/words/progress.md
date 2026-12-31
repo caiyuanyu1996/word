@@ -11,7 +11,7 @@ description: A stepping forward; forward movement toward a goal.
 
 ## Parts
 
-[[pro]] (forward) + gress (step) → **step forward**.
+[[pro]] (forward) + [[grad]] (step) → **step forward**.
 
 ## Meaning
 
@@ -28,4 +28,4 @@ description: A stepping forward; forward movement toward a goal.
 
 ## Word family
 
-Prefix entry: [[pro]].
+Prefix entry: [[pro]], root entry: [[grad]].

@@ -30,6 +30,13 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 | [[ory]] | place / relating to | [[territory]], directory, factory |
 | [[ship]] | state, role, skill | [[friendship]], [[membership]], leadership |
 | [[dom]] | state, realm | [[freedom]], [[kingdom]], wisdom |
+| [[ant]] | person / doing | assistant, servant, tolerant |
+| [[cy]] | state, quality | fluency, privacy, adequacy |
+| [[ee]] | recipient of action | employee, trainee, refugee |
+| [[hood]] | state, role, group | childhood, neighborhood, brotherhood |
+| [[ician]] | specialist in a field | musician, electrician, physician |
+| [[logy]] | field of study | [[biology]], geology, psychology |
+| [[itude]] | state, quality | attitude, latitude, magnitude |
 
 ## Adjective suffixes
 
@@ -50,6 +57,7 @@ Suffixes tell you **what kind of word** you are looking at, and often what it ca
 - [[en]] — make: [[tighten]], [[deepen]], strengthen
 - [[ate]] — make/cause: [[generate]], [[activate]], separate
 - [[ly]] — manner: [[carefully]] (but note *friendly* is an adjective)
+- [[ward]] — direction toward: forward, backward, upward
 
 ## Suffixes move the stress
 

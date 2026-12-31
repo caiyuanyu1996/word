@@ -67,6 +67,21 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[therm]] — *therme*, heat
 - [[aqu]] — *aqua*, water
 - [[astr]] — *astron*, star
+- [[fid]] — *fidere*, to trust, believe
+- [[ced]] — *cedere*, to go, yield
+- [[cord]] — *cor, cordis*, heart
+- [[cur]] — *currere*, to run
+- [[doc]] — *docere*, to teach
+- [[dur]] — *durus*, hard, lasting
+- [[equ]] — *aequus*, equal, even
+- [[fort]] — *fortis*, strong
+- [[flu]] — *fluere*, to flow
+- [[grad]] — *gradi, gradus*, to step, walk
+- [[jud]] — *judicare*, to judge
+- [[lev]] — *levis*, light, raise
+- [[medi]] — *medius*, middle
+- [[mort]] — *mors, mortis*, death
+- [[nov]] — *novus*, new
 
 ## How families form
 
