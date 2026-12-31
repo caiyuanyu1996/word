@@ -34,6 +34,7 @@ Prefixes do three jobs: **negate**, **direct**, and **grade**. They almost never
 | intra- | within | intranet, intramuscular |
 | [[ex]] | out, former | [[export]], [[expose]], exhale, ex-manager |
 | [[pre]] / post- | before / after | [[predict]], preview, postpone |
+| [[per]] | through, thoroughly, for each | [[percent]], permit, persist |
 | [[re]] | again, back | [[reverse]], [[respect]], rebuild, return |
 | [[com]] | together | [[convert]], [[compose]], [[conduct]], connect |
 | [[contra]] | against | [[contradict]], contrast, controversy |

@@ -299,6 +299,26 @@ One page per word, and a page is created only when real content — a video, an 
 - [[dormitory]] — a place for sleeping
 - [[translucent]] — letting some light through
 
+- [[pedal]] — a foot-operated control
+- [[docile]] — ready to be taught or led
+- [[florist]] — a flower seller/arranger
+- [[pacify]] — make peaceful; calm
+- [[culpable]] — deserving blame
+- [[lavatory]] — a washing place; washroom
+- [[accelerate]] — speed up
+- [[animal]] — a living breathing creature
+- [[altitude]] — height above a level
+- [[exclaim]] — cry out suddenly
+- [[incubate]] — lie on eggs; nurture growth
+- [[erroneous]] — full of error; wrong
+- [[fallible]] — capable of error
+- [[prejudice]] — judging beforehand; bias
+- [[illusion]] — a deceptive appearance or idea
+- [[president]] — the one who sits before; leader
+- [[excuse]] — free from blame; forgive
+- [[percent]] — per hundred
+- [[dubious]] — full of doubt; questionable
+
 ## What a word page contains
 
 1. **Parts** — the prefixes, roots, and suffixes, each linking to its entity page
