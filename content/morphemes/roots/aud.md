@@ -17,7 +17,7 @@ aliases:
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
 | [[audacious]] | aud (dare) + -acious | daring quality | bold or recklessly confident |
-| audacity | aud (dare) + -acity | daring quality | boldness or confident courage |
+| [[audacity]] | aud (dare) + -acity | daring quality | boldness or confident courage |
 | audit | aud (hear; inherited whole) | hearing | originally a hearing or examination; now an official financial check |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.

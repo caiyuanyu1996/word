@@ -15,7 +15,7 @@ aliases:
 
 ## Core sense
 
-- collection / place: [[dictionary]] (word collection), library, diary
+- collection / place: [[dictionary]] (word collection), [[library]], [[diary]]
 - person: secretary, missionary
 - adjective: temporary, dietary
 
@@ -28,5 +28,7 @@ In [[dictionary]], *dict* means *say/word*, so the suffix points to a collection
 | Word | Parts | What it means |
 |---|---|---|
 | [[dictionary]] | dict (word) + -ion + -ary (collection) → collection of words | **Noun.** A reference book listing words in alphabetical order with meanings, pronunciation and usage. |
+| [[library]] | libr (book) + -ary (place/collection) → collection of books | **Noun.** A place or collection of books, images, or reference material. |
+| [[diary]] | di (day) + -ary (place/collection) → daily record | **Noun.** A book or record kept day by day. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

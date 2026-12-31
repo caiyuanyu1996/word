@@ -16,9 +16,9 @@ aliases:
 
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
-| final | fin (end) + -al | relating to the end | last in a series; decisive |
+| [[final]] | fin (end) + -al | relating to the end | last in a series; decisive |
 | [[finish]] | fin (end) + -ish | bring to an end | complete something |
-| define | de- (down) + fin (boundary) | mark a boundary | state the exact meaning or limits |
+| [[define]] | de- (down) + fin (boundary) | mark a boundary | state the exact meaning or limits |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.
 

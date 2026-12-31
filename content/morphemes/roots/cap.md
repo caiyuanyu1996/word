@@ -19,8 +19,8 @@ aliases:
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
 | [[capture]] | cap (take) + -ture | the act of taking | catch a person, animal, or moment |
-| accept | ac- (toward) + cept (take) | take toward oneself | agree to receive |
-| capable | cap (hold) + -able | able to hold | having enough skill or capacity |
+| [[accept]] | ac- (toward) + cept (take) | take toward oneself | agree to receive |
+| [[capable]] | cap (hold) + -able | able to hold | having enough skill or capacity |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.
 

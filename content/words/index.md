@@ -71,6 +71,63 @@ One page per word, and a page is created only when real content — a video, an 
 - [[counterattack]] — attack against an attack
 - [[geography]] — description of the earth
 - [[geology]] — study of the earth
+- [[import]] — carry in
+- [[support]] — carry from underneath
+- [[report]] — carry back news
+- [[porter]] — one who carries
+- [[portfolio]] — carried sheets; a collection of work
+- [[deport]] — carry away; expel from a country
+- [[important]] — carrying weight; significant
+- [[accept]] — take toward oneself
+- [[capable]] — able to hold; having enough skill
+- [[final]] — relating to the end
+- [[define]] — mark a boundary; state the limits
+- [[dentist]] — tooth specialist
+- [[denture]] — removable artificial teeth
+- [[synchronize]] — make time together
+- [[chronology]] — arrangement of events by date
+- [[corpse]] — a dead body
+- [[corpus]] — a body of texts or data
+- [[metamorphosis]] — a major change of form
+- [[morphology]] — the study of shape and structure
+- [[abbreviation]] — a shortened form
+- [[brevity]] — shortness of speech or text
+- [[audio]] — recorded or transmitted sound
+- [[audition]] — a hearing tryout
+- [[audacity]] — bold daring
+- [[biography]] — written account of a life
+- [[international]] — between nations
+- [[interview]] — a conversation between parties
+- [[preview]] — a view before release
+- [[project]] — a planned task; throw forward
+- [[progress]] — step forward
+- [[protect]] — cover in front; keep safe
+- [[telephone]] — sound carried from far
+- [[translate]] — carry across in language
+- [[transform]] — carry across in form
+- [[multiple]] — many in number
+- [[library]] — collection of books or material
+- [[diary]] — daily record
+- [[confidence]] — state of trust
+- [[powerful]] — full of power
+- [[helpful]] — capable of helping
+- [[production]] — the act of producing
+- [[decision]] — a choice reached
+- [[optimism]] — hopeful outlook
+- [[artist]] — art practitioner
+- [[equality]] — state of being equal
+- [[purity]] — quality of being pure
+- [[protective]] — tending to protect
+- [[careless]] — without care
+- [[equipment]] — gear provided for a task
+- [[development]] — process of growing or building
+- [[actor]] — person who acts
+- [[sensor]] — thing that senses
+- [[famous]] — widely known
+- [[curious]] — eager to know; unusual
+- [[happiness]] — state of being happy
+- [[natural]] — relating to nature
+- [[coastal]] — relating to the coast
 
 ## What a word page contains
 

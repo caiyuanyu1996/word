@@ -14,7 +14,7 @@ aliases:
 
 ## Core sense
 
-- writing/description: [[geography]], biography, photography
+- writing/description: [[geography]], [[biography]], photography
 - recording: radiography, choreography
 
 ## Words in this vault

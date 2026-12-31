@@ -15,7 +15,7 @@ aliases:
 ## Core sense
 
 - down: [[describe]] (write down), descend, decline
-- away / off: detach, derail, remove
+- away / off: detach, [[deport]], remove
 
 ## How to read it
 

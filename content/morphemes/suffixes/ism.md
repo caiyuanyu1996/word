@@ -14,7 +14,7 @@ aliases:
 
 ## Core sense
 
-- system of belief: [[realism]], optimism, capitalism
+- system of belief: [[realism]], [[optimism]], capitalism
 - practice or movement: criticism, tourism, racism
 - characteristic: mannerism, aphorism
 
@@ -27,5 +27,6 @@ aliases:
 | Word | Parts | What it means |
 |---|---|---|
 | [[realism]] | real + -ism (style/system) → taking reality seriously | **Noun.** A view or style based on real facts and ordinary reality. |
+| [[optimism]] | optim (best) + -ism (outlook) → outlook toward the best | **Noun.** A tendency to expect the best outcome; hopeful outlook. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

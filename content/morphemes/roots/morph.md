@@ -17,8 +17,8 @@ aliases:
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
 | [[amorphous]] | a- (without) + morph (form) + -ous | without form | having no clear shape or structure |
-| metamorphosis | meta- (change) + morph (form) + -osis | change of form | a major change in shape or character |
-| morphology | morph (form) + logy (study) | study of form | the study of shape and structure |
+| [[metamorphosis]] | meta- (change) + morph (form) + -osis | change of form | a major change in shape or character |
+| [[morphology]] | morph (form) + logy (study) | study of form | the study of shape and structure |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.
 

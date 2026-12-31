@@ -19,7 +19,7 @@ aliases:
 
 ## Core sense
 
-- toward: [[attract]] (pull toward), [[admit]] (send to), accept, affect
+- toward: [[attract]] (pull toward), [[admit]] (send to), [[accept]], affect
 - variants: accompany, appoint, attend
 
 ## How to read it

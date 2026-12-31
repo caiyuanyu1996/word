@@ -17,8 +17,8 @@ aliases:
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
 | [[brief]] | brev (short) | short in time or length | a short statement, document, or delivery |
-| abbreviation | brev (short) + -ation | making short | a shortened form of a word or phrase |
-| brevity | brev (short) + -ity | shortness | how short a speech, text, or period is |
+| [[abbreviation]] | brev (short) + -ation | making short | a shortened form of a word or phrase |
+| [[brevity]] | brev (short) + -ity | shortness | how short a speech, text, or period is |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.
 

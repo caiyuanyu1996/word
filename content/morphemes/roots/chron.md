@@ -17,8 +17,8 @@ aliases:
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
 | [[chronic]] | chron (time) + -ic | relating to time | lasting a long time, usually of an illness or problem |
-| synchronize | syn- (together) + chron (time) + -ize | make time together | arrange events to happen at the same time |
-| chronology | chron (time) + logy (study/order) | order of time | the arrangement of events by date |
+| [[synchronize]] | syn- (together) + chron (time) + -ize | make time together | arrange events to happen at the same time |
+| [[chronology]] | chron (time) + logy (study/order) | order of time | the arrangement of events by date |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.
 

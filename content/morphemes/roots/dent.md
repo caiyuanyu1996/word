@@ -18,8 +18,8 @@ aliases:
 | Word | Parts | Literal sense | Modern sense |
 |---|---|---|---|
 | [[dental]] | dent (tooth) + -al | relating to teeth | connected with teeth or oral care |
-| dentist | dent (tooth) + -ist | tooth specialist | a person who treats teeth |
-| denture | dent (tooth) + -ure | tooth device | a removable set of artificial teeth |
+| [[dentist]] | dent (tooth) + -ist | tooth specialist | a person who treats teeth |
+| [[denture]] | dent (tooth) + -ure | tooth device | a removable set of artificial teeth |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.
 

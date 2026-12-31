@@ -19,13 +19,13 @@ aliases:
 | [[export]] | ex- (out) + port | carry out | send goods abroad |
 | [[transport]] | trans- (across) + port | carry across | move people or goods |
 | [[portable]] | port + -able | can be carried | easy to move |
-| import | im- (in) + port | carry in | bring goods into a country |
-| support | sup- (from below) + port | carry from underneath | hold up; help |
-| report | re- (back) + port | carry back | bring news back |
-| porter | port + -er | one who carries | luggage carrier |
-| portfolio | port + folio (leaf/sheet) | carried sheets | collection of work |
-| deport | de- (away) + port | carry away | expel from a country |
-| important | im- + port + -ant | carrying weight | significant |
+| [[import]] | im- (in) + port | carry in | bring goods into a country |
+| [[support]] | sup- (from below) + port | carry from underneath | hold up; help |
+| [[report]] | re- (back) + port | carry back | bring news back |
+| [[porter]] | port + -er | one who carries | luggage carrier |
+| [[portfolio]] | port + folio (leaf/sheet) | carried sheets | collection of work |
+| [[deport]] | de- (away) + port | carry away | expel from a country |
+| [[important]] | im- + port + -ant | carrying weight | significant |
 
 Rows with links have their own word page. The rest are promoted to pages when a video or article needs them.
 

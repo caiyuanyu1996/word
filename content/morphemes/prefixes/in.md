@@ -19,7 +19,7 @@ aliases:
 
 - into: [[inspect]] (look into), include, income
 - not: impossible, illegal, irregular
-- assimilation: import, impulse, illogical, irregular
+- assimilation: [[import]], impulse, illogical, irregular
 
 ## How to read it
 

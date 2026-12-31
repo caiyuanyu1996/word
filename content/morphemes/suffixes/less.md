@@ -14,7 +14,7 @@ aliases:
 
 ## Core sense
 
-- without: waterproof, [[useless]], careless
+- without: waterproof, [[useless]], [[careless]]
 - lacking: homeless, powerless, nameless
 - unable to: countless, relentless
 
@@ -27,5 +27,6 @@ Compare it with [[ful]]: *useful* has use; *useless* lacks useful value.
 | Word | Parts | What it means |
 |---|---|---|
 | [[useless]] | use + -less (without) → without use | **Adjective.** Not useful; without practical value. |
+| [[careless]] | care (attention) + -less (without) → without care | **Adjective.** Not giving enough attention; resulting from lack of care. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.

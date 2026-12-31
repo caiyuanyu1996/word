@@ -14,7 +14,7 @@ aliases:
 
 ## Core sense
 
-- life: [[biology]] (study of life), biography, biodegradable
+- life: [[biology]] (study of life), [[biography]], biodegradable
 
 ## How to read it
 
@@ -25,5 +25,6 @@ In [[biology]], *logy* means *study*, so the word is the study of life.
 | Word | Parts | What it means |
 |---|---|---|
 | [[biology]] | bio- (life) + log (study) + -y → study of life | **Noun.** The science of living organisms, their structure and behaviour. *bio-* names the subject matter: life itself. |
+| [[biography]] | bio- (life) + graphy (writing) → writing about a life | **Noun.** A written account of a person's life. |
 
 Every row links to its own word page with the full breakdown and practice sentences. The plain-text examples above become pages when real content needs them.
