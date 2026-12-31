@@ -172,6 +172,24 @@ A root is the irreducible core of a word — usually a Latin or Greek verb carry
 - [[mov]] — *movere*, move
 - [[nav]] — *navis*, ship
 - [[opt]] — *optare*, choose, wish
+- [[pend]] — *pendere*, hang, weigh, pay
+- [[phil]] — *philos*, loving
+- [[popul]] — *populus*, the people
+- [[prehend]] — *prehendere*, seize, grasp
+- [[prim]] — *primus*, first
+- [[prob]] — *probare*, test, prove
+- [[psych]] — *psyche*, mind, soul
+- [[punct]] — *pungere*, prick, point
+- [[rect]] — *regere*, straight, guide
+- [[reg]] — *regere*, rule, guide
+- [[rupt]] — *rumpere*, break
+- [[sect]] — *secare*, cut
+- [[sed]] — *sedere*, sit
+- [[serv]] — *servire / servare*, serve, keep
+- [[sign]] — *signum*, mark
+- [[sol]] — *solus*, alone
+- [[soci]] — *socius*, companion
+- [[sequ]] — *sequi*, follow
 
 ## How families form
 
